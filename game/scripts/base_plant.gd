@@ -11,7 +11,7 @@ func _ready() -> void:
 	pass
 
 func _process(delta: float) -> void:
-	if !_animation.is_playing() and !drag:
+	if !_animation.is_playing() && !drag:
 		_animation.play("idle")
 
 func take_damage(amount: int) -> void:

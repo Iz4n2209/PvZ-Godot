@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://colv3lvk1uox4"]
+
+[ext_resource type="Script" uid="uid://dg255oqcioe3c" path="res://scripts/plants/offensive_plant.gd" id="1_fsqin"]
+
+[node name="OffensivePlant" type="Node3D"]
+script = ExtResource("1_fsqin")
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="Marker3D" type="Marker3D" parent="."]
+
+[node name="RayCast3D" type="RayCast3D" parent="."]

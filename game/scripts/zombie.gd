@@ -1,7 +1,5 @@
 extends CharacterBody3D
 
-enum {WALK, ATTACK, DIE}
-
 var _speed : float = 55.0
 const _DIRECTION : int = 1
 

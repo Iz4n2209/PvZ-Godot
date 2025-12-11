@@ -8,7 +8,7 @@ var _show_plant_on_cursor = false
 var _preview_plant : Node3D
 
 # gestión
-const SUN_START : int = 50
+const SUN_START : int = 500
 var sun : int
 var _plant_selected : PackedScene
 var _cost_plant_selected : int = 0

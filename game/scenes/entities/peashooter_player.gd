@@ -7,7 +7,7 @@ var THROWS = [
 ]
 
 func _ready() -> void:
-	get_parent().connect("shoot", self._play)
+	get_parent().connect("attack", self._play)
 
 
 func _play() -> void:
