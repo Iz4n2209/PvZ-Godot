@@ -12,8 +12,6 @@ const _DIRECTION : int = 1
 var girl_next_door = false
 var _strongness : int = 100
 var _attack_cooldown : float = 1.0
-var _current_state = WALK
-var _previous_state = null
 var _health : int = 100
 signal effect(name : String)
 

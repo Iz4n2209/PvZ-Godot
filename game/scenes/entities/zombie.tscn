@@ -74,8 +74,6 @@ script = ExtResource("6_q0vya")
 script = ExtResource("7_8xkb4")
 
 [connection signal="effect" from="." to="AudioStreamPlayer" method="_on_zombie_effect"]
-[connection signal="area_entered" from="DetectPlants" to="." method="_on_area_3d_area_entered"]
 [connection signal="area_entered" from="DetectPlants" to="StateMachine/ZombieStateWalk" method="_on_detect_plants_area_entered"]
-[connection signal="area_exited" from="DetectPlants" to="." method="_on_area_3d_area_exited"]
 [connection signal="area_exited" from="DetectPlants" to="StateMachine/ZombieStateAttack" method="_on_detect_plants_area_exited"]
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
