@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://dhybqjqocvduu"]
+
+[ext_resource type="Texture2D" uid="uid://cnwaxk01cew87" path="res://assets/objects/Sun.png" id="1_njk2a"]
+[ext_resource type="Script" uid="uid://cmx6tclndjo0d" path="res://scripts/soles.gd" id="1_woscy"]
+[ext_resource type="FontFile" uid="uid://dnkxb538l4nmk" path="res://fonts/Pixellari.ttf" id="2_mu7n3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mu7n3"]
+atlas = ExtResource("1_njk2a")
+region = Rect2(25.999653, 0, 26.000347, 26)
+
+[node name="Soles" type="Panel"]
+custom_minimum_size = Vector2(160, 80)
+offset_right = 160.0
+offset_bottom = 80.0
+script = ExtResource("1_woscy")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = 6.0
+offset_right = -80.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_mu7n3")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 94.0
+offset_top = -53.0
+offset_right = -15.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("2_mu7n3")
+theme_override_font_sizes/font_size = 30
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1

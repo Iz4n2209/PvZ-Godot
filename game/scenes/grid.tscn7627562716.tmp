@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://do3rexmkn183f"]
+
+[ext_resource type="Script" uid="uid://s73om5l8x66c" path="res://scripts/grid.gd" id="1_lsc66"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_lldjl"]
+lightmap_size_hint = Vector2i(7, 12)
+size = Vector2(1.5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lsc66"]
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.07058824, 0.49803922, 0.5019608, 1)
+roughness = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e3oq1"]
+
+[node name="Grid" type="Area3D"]
+script = ExtResource("1_lsc66")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_lldjl")
+surface_material_override/0 = SubResource("StandardMaterial3D_lsc66")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.5, 0, 0, 0, 2, 0, 0, 0, 1, 0, -1, 0)
+shape = SubResource("BoxShape3D_e3oq1")

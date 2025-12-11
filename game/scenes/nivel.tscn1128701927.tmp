@@ -1,0 +1,54 @@
+[gd_scene load_steps=9 format=3 uid="uid://bxsipuj0mhftv"]
+
+[ext_resource type="Script" uid="uid://b6u6lnwmshnyw" path="res://scripts/camera.gd" id="1_ul41a"]
+[ext_resource type="Script" uid="uid://vggtskvbcpr5" path="res://scripts/ejes3D.gd" id="1_xkxn8"]
+[ext_resource type="PackedScene" uid="uid://cpd5y0hbvbipo" path="res://escenas/mapa.tscn" id="3_xkxn8"]
+[ext_resource type="Script" uid="uid://dv60ogm26sbao" path="res://scripts/reproductor_musica.gd" id="4_rmw23"]
+[ext_resource type="PackedScene" uid="uid://bev016xpc15bo" path="res://escenas/hud.tscn" id="5_wddsb"]
+[ext_resource type="Script" uid="uid://5kyt5lvfv0k1" path="res://escenas/reproductor_efectos.gd" id="7_6uhjk"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_rmw23"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wddsb"]
+size = Vector2(20, 20)
+
+[node name="Nivel" type="Node3D"]
+
+[node name="Ejes3D" type="Node3D" parent="."]
+visible = false
+script = ExtResource("1_xkxn8")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-4.371139e-08, -0.91913533, 0.39394188, 0, 0.39394188, 0.91913533, -1, 4.017668e-08, -1.7219746e-08, 3, 5.5, -2)
+projection = 1
+size = 8.0
+script = ExtResource("1_ul41a")
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D"]
+target_position = Vector3(0, 0, -1)
+collide_with_areas = true
+collide_with_bodies = false
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.9396926, -0.24184476, 0.24184476, 0, 0.7071067, 0.7071067, -0.34202015, 0.6644629, -0.6644629, 3, 4, -3)
+shadow_enabled = true
+
+[node name="Map" parent="." instance=ExtResource("3_xkxn8")]
+
+[node name="Escenario" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075, -0.01)
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Escenario"]
+shape = SubResource("WorldBoundaryShape3D_rmw23")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Escenario"]
+mesh = SubResource("PlaneMesh_wddsb")
+
+[node name="HUD" parent="." instance=ExtResource("5_wddsb")]
+
+[node name="ReproductorMusica" type="AudioStreamPlayer" parent="."]
+script = ExtResource("4_rmw23")
+
+[node name="ReproductorEfectos" type="AudioStreamPlayer" parent="."]
+script = ExtResource("7_6uhjk")

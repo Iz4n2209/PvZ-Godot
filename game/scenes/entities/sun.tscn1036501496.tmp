@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://q7ixicxkvwia"]
+
+[ext_resource type="Script" uid="uid://cqhk802t5lopu" path="res://scripts/sun.gd" id="1_gqyqn"]
+[ext_resource type="Texture2D" uid="uid://cnwaxk01cew87" path="res://assets/objects/Sun.png" id="1_neooi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqyqn"]
+atlas = ExtResource("1_neooi")
+region = Rect2(0, 0, 26, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xdl0o"]
+atlas = ExtResource("1_neooi")
+region = Rect2(26, 0, 26, 26)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1yunq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gqyqn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xdl0o")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mdl8u"]
+
+[node name="Sun" type="Area3D"]
+script = ExtResource("1_gqyqn")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+fixed_size = true
+sprite_frames = SubResource("SpriteFrames_1yunq")
+frame_progress = 0.5098278
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+shape = SubResource("SphereShape3D_mdl8u")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+visible = false
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

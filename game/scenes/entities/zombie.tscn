@@ -1,0 +1,67 @@
+[gd_scene load_steps=9 format=3 uid="uid://dfqbe5lufaydb"]
+
+[ext_resource type="PackedScene" uid="uid://dyruejcgfm3js" path="res://models/zombie/scene.tscn" id="1_frpv3"]
+[ext_resource type="Shader" uid="uid://d2b82uswuxai0" path="res://shaders/zombie_proximity.gdshader" id="2_47c00"]
+[ext_resource type="Script" uid="uid://dh41f3ok6qlvd" path="res://scripts/zombie.gd" id="2_asks5"]
+[ext_resource type="Script" uid="uid://cxjnhl3gtgcki" path="res://scripts/zombie_player.gd" id="3_asks5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8iiss"]
+render_priority = 0
+shader = ExtResource("2_47c00")
+shader_parameter/flash_color = Color(1, 0, 0, 1)
+shader_parameter/speed = 7.5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_frpv3"]
+size = Vector3(1, 1.7512207, 0.8673096)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_asks5"]
+size = Vector3(0.5, 1.737, 0.315)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_47c00"]
+size = Vector3(0.4859619, 1.7565918, 0.11755371)
+
+[node name="Zombie" type="CharacterBody3D"]
+transform = Transform3D(-0.885, 0, -1.3363129e-07, 0, 0.885, 0, 1.3363129e-07, 0, -0.885, 0, 0, 0)
+collision_layer = 12
+collision_mask = 4
+script = ExtResource("2_asks5")
+_shader_proximity = SubResource("ShaderMaterial_8iiss")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_frpv3")]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7763568e-15, 0.88854975, -0.066345215)
+shape = SubResource("BoxShape3D_frpv3")
+debug_color = Color(0, 0.5950001, 0.7, 1)
+
+[node name="DetectPlants" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.123584e-08, 0.7084788, -0.5860697)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectPlants"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0047607683, 0.1692313, -0.081872344)
+shape = SubResource("BoxShape3D_asks5")
+debug_color = Color(0.9597164, 6.738305e-07, 0.49077034, 1)
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+script = ExtResource("3_asks5")
+
+[node name="Timer" type="Timer" parent="AudioStreamPlayer"]
+
+[node name="Hitbox" type="Area3D" parent="."]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.009094238, 0.88366693, -0.059631366)
+shape = SubResource("BoxShape3D_47c00")
+debug_color = Color(0, 1, 0.69803923, 1)
+
+[connection signal="effect" from="." to="AudioStreamPlayer" method="_on_zombie_effect"]
+[connection signal="area_entered" from="DetectPlants" to="." method="_on_area_3d_area_entered"]
+[connection signal="area_exited" from="DetectPlants" to="." method="_on_area_3d_area_exited"]
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

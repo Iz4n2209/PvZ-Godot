@@ -1,0 +1,523 @@
+[gd_scene load_steps=25 format=4 uid="uid://dyruejcgfm3js"]
+
+[ext_resource type="Texture2D" uid="uid://dp4yktrhfweo" path="res://models/zombie/textures/plants-vs-zombies-modern-day-zombie.png_baseColor.png" id="1_pvhde"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u52a3"]
+resource_name = "plants-vs-zombies-modern-day-zombie.png"
+cull_mode = 2
+albedo_texture = ExtResource("1_pvhde")
+roughness = 0.4
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_dovly"]
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"format": 34900799489,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABAABAAMAAgAFAAAABQADAAAAAgAEAAYAAgAGAAUABAADAAcABgAEAAcABQAHAAMABgAHAAUA"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAAAAP////8AAP//AAD//wAAAAAAAP//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_rtfee"]
+resource_name = "Sketchfab_Scene_cube_1_plants-vs-zombies-modern-day-zombie_png_0"
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"attribute_data": PackedByteArray("/18AAP9fAAAAAMA+AAAAAAAAwD4AAAAAAADAPgAAAAAAAMA+AAAAAAAAwD4AAAAAAADAPgAAAAD/T/8v/0//LwAAoD4AAEA+AACgPgAAQD4AAKA+AABAPgAAoD4AAEA+AACgPgAAQD4AAKA+AABAPv9PAAD/TwAAAACgPgAAAAAAAKA+AAAAAAAAoD4AAAAAAACgPgAAAAAAAKA+AAAAAAAAoD4AAAAA/1//L/9f/y8AAMA+AABAPgAAwD4AAEA+AADAPgAAQD4AAMA+AABAPgAAwD4AAEA+AADAPgAAQD7/bwAA/28AAAAA4D4AAAAAAADgPgAAAAAAAOA+AAAAAAAA4D4AAAAAAADgPgAAAAAAAOA+AAAAAP9f/y//X/8vAADAPgAAQD4AAMA+AABAPgAAwD4AAEA+AADAPgAAQD4AAMA+AABAPgAAwD4AAEA+/18AAP9fAAAAAMA+AAAAAAAAwD4AAAAAAADAPgAAAAAAAMA+AAAAAAAAwD4AAAAAAADAPgAAAAD/b/8v/2//LwAA4D4AAEA+AADgPgAAQD4AAOA+AABAPgAA4D4AAEA+AADgPgAAQD4AAOA+AABAPv9/AAD/fwAAAAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAAAAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAA/2//L/9v/y8AAOA+AABAPgAA4D4AAEA+AADgPgAAQD4AAOA+AABAPgAA4D4AAEA+AADgPgAAQD7/bwAA/28AAAAA4D4AAAAAAADgPgAAAAAAAOA+AAAAAAAA4D4AAAAAAADgPgAAAAAAAOA+AAAAAP9//y//f/8vAAAAPwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPgAAAD8AAEA+/08AAP9PAAAAAKA+AAAAAAAAoD4AAAAAAACgPgAAAAAAAKA+AAAAAAAAoD4AAAAAAACgPgAAAAD/P/8v/z//LwAAgD4AAEA+AACAPgAAQD4AAIA+AABAPgAAgD4AAEA+AACAPgAAQD4AAIA+AABAPv8/AAD/PwAAAACAPgAAAAAAAIA+AAAAAAAAgD4AAAAAAACAPgAAAAAAAIA+AAAAAAAAgD4AAAAA/0//L/9P/y8AAKA+AABAPgAAoD4AAEA+AACgPgAAQD4AAKA+AABAPgAAoD4AAEA+AACgPgAAQD7/T/8//0//PwAAoD4AAIA+AACgPgAAgD4AAKA+AACAPgAAoD4AAIA+AACgPgAAgD4AAKA+AACAPv9f/y//X/8vAADAPgAAQD4AAMA+AABAPgAAwD4AAEA+AADAPgAAQD4AAMA+AABAPgAAwD4AAEA+/1//P/9f/z8AAMA+AACAPgAAwD4AAIA+AADAPgAAgD4AAMA+AACAPgAAwD4AAIA+AADAPgAAgD7/T/8v/0//LwAAoD4AAEA+AACgPgAAQD4AAKA+AABAPgAAoD4AAEA+AACgPgAAQD4AAKA+AABAPv9f/y//X/8vAADAPgAAQD4AAMA+AABAPgAAwD4AAEA+AADAPgAAQD4AAMA+AABAPgAAwD4AAEA+/2//P/9v/z8AAOA+AACAPgAA4D4AAIA+AADgPgAAgD4AAOA+AACAPgAA4D4AAIA+AADgPgAAgD7/b/8v/2//LwAA4D4AAEA+AADgPgAAQD4AAOA+AABAPgAA4D4AAEA+AADgPgAAQD4AAOA+AABAPv9f/z//X/8/AADAPgAAgD4AAMA+AACAPgAAwD4AAIA+AADAPgAAgD4AAMA+AACAPgAAwD4AAIA+"),
+"format": 34900799991,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_u52a3"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAAAA//8AAP//AAD//wAAAAAAAP///////wAA/////wAA//////////8AAP////8AAAAA/////////////wAAAAD//////////////////wAA/////wAA////////AAAAAAAA//8AAP///////wAAAAD/////AAD//wAA//8AAP//////v/////8AAP+//////////78AAP//AAD/vwAAAAAAAP8///8AAP///z///wAAAAD/PwAAAAD///8/////f////3////9/////f/+//3//v/9//7//f/+//3//f/9//3//f/9//3//f/9//z//f/8//3//P/9//z//f////3////9/////f////38AAP9/AAD/fwAA/38AAP9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_dovly")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pvhde"]
+albedo_texture = ExtResource("1_pvhde")
+texture_filter = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_h8dwe"]
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"format": 34900799489,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABAABAAMAAgAFAAAABQADAAAAAgAEAAYAAgAGAAUABAADAAcABgAEAAcABQAHAAMABgAHAAUA"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAAAAP////8AAP//AAD//wAAAAAAAP//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_yp8ul"]
+resource_name = "Sketchfab_Scene_cube_plants-vs-zombies-modern-day-zombie_png_0"
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"attribute_data": PackedByteArray("/x//f/8f/38AAAA+AAAAPwAAAD4AAAA/AAAAPgAAAD8AAAA+AAAAPwAAAD4AAAA/AAAAPgAAAD//D/+v/w//rwAAgD0AADA/AACAPQAAMD8AAIA9AAAwPwAAgD0AADA/AACAPQAAMD8AAIA9AAAwP/8P/3//D/9/AACAPQAAAD8AAIA9AAAAPwAAgD0AAAA/AACAPQAAAD8AAIA9AAAAPwAAgD0AAAA//x//r/8f/68AAAA+AAAwPwAAAD4AADA/AAAAPgAAMD8AAAA+AAAwPwAAAD4AADA/AAAAPgAAMD//L/9//y//fwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAP/8f/6//H/+vAAAAPgAAMD8AAAA+AAAwPwAAAD4AADA/AAAAPgAAMD8AAAA+AAAwPwAAAD4AADA//x//f/8f/38AAAA+AAAAPwAAAD4AAAA/AAAAPgAAAD8AAAA+AAAAPwAAAD4AAAA/AAAAPgAAAD//L/+v/y//rwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwP/8//3//P/9/AACAPgAAAD8AAIA+AAAAPwAAgD4AAAA/AACAPgAAAD8AAIA+AAAAPwAAgD4AAAA//y//r/8v/68AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD//L/9//y//fwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAP/8//6//P/+vAACAPgAAMD8AAIA+AAAwPwAAgD4AADA/AACAPgAAMD8AAIA+AAAwPwAAgD4AADA//w//f/8P/38AAIA9AAAAPwAAgD0AAAA/AACAPQAAAD8AAIA9AAAAPwAAgD0AAAA/AACAPQAAAD8AAP+vAAD/rwAAAAAAADA/AAAAAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAAAAAwPwAA/38AAP9/AAAAAAAAAD8AAAAAAAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAAAAAAPwAAAAAAAAA//w//r/8P/68AAIA9AAAwPwAAgD0AADA/AACAPQAAMD8AAIA9AAAwPwAAgD0AADA/AACAPQAAMD//D/+//w//vwAAgD0AAEA/AACAPQAAQD8AAIA9AABAPwAAgD0AAEA/AACAPQAAQD8AAIA9AABAP/8f/6//H/+vAAAAPgAAMD8AAAA+AAAwPwAAAD4AADA/AAAAPgAAMD8AAAA+AAAwPwAAAD4AADA//x//v/8f/78AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD8AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD//D/+v/w//rwAAgD0AADA/AACAPQAAMD8AAIA9AAAwPwAAgD0AADA/AACAPQAAMD8AAIA9AAAwP/8f/6//H/+vAAAAPgAAMD8AAAA+AAAwPwAAAD4AADA/AAAAPgAAMD8AAAA+AAAwPwAAAD4AADA//y//v/8v/78AAEA+AABAPwAAQD4AAEA/AABAPgAAQD8AAEA+AABAPwAAQD4AAEA/AABAPgAAQD//L/+v/y//rwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwP/8f/7//H/+/AAAAPgAAQD8AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD8AAAA+AABAPwAAAD4AAEA/"),
+"format": 34900799991,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_u52a3"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAAAA//8AAP//AAD//wAAAAAAAP///////wAA/////wAA//////////8AAP////8AAAAA/////////////wAAAAD//////////////////wAA/////wAA////////AAAAAAAA//8AAP///////wAAAAD/////AAD//wAA//8AAP//////v/////8AAP+//////////78AAP//AAD/vwAAAAAAAP8///8AAP///z///wAAAAD/PwAAAAD///8/////f////3////9/////f/+//3//v/9//7//f/+//3//f/9//3//f/9//3//f/9//z//f/8//3//P/9//z//f////3////9/////f////38AAP9/AAD/fwAA/38AAP9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_h8dwe")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_33pa1"]
+albedo_texture = ExtResource("1_pvhde")
+texture_filter = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ts5gf"]
+_surfaces = [{
+"aabb": AABB(-6.25, 0, -6.875, 50, 50, 50.625),
+"format": 34900799489,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABAABAAMAAgAFAAAABQADAAAAAgAEAAYAAgAGAAUABAADAAcABgAEAAcABQAHAAMABgAHAAUA"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAAAAP////8AAP//AAD//wAAAAAAAP//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_00osp"]
+resource_name = "Sketchfab_Scene_cube_5_plants-vs-zombies-modern-day-zombie_png_0"
+_surfaces = [{
+"aabb": AABB(-6.25, 0, -6.875, 50, 50, 50.625),
+"attribute_data": PackedByteArray("/x//v/8f/78AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD8AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD//P//f/z//3wAAgD4AAGA/AACAPgAAYD8AAIA+AABgPwAAgD4AAGA/AACAPgAAYD8AAIA+AABgP/8//7//P/+/AACAPgAAQD8AAIA+AABAPwAAgD4AAEA/AACAPgAAQD8AAIA+AABAPwAAgD4AAEA//x//3/8f/98AAAA+AABgPwAAAD4AAGA/AAAAPgAAYD8AAAA+AABgPwAAAD4AAGA/AAAAPgAAYD8AAP+/AAD/vwAAAAAAAEA/AAAAAAAAQD8AAAAAAABAPwAAAAAAAEA/AAAAAAAAQD8AAAAAAABAP/8f/9//H//fAAAAPgAAYD8AAAA+AABgPwAAAD4AAGA/AAAAPgAAYD8AAAA+AABgPwAAAD4AAGA//x//v/8f/78AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD8AAAA+AABAPwAAAD4AAEA/AAAAPgAAQD8AAP/fAAD/3wAAAAAAAGA/AAAAAAAAYD8AAAAAAABgPwAAAAAAAGA/AAAAAAAAYD8AAAAAAABgP/9f/7//X/+/AADAPgAAQD8AAMA+AABAPwAAwD4AAEA/AADAPgAAQD8AAMA+AABAPwAAwD4AAEA//3//3/9//98AAAA/AABgPwAAAD8AAGA/AAAAPwAAYD8AAAA/AABgPwAAAD8AAGA/AAAAPwAAYD//f/+//3//vwAAAD8AAEA/AAAAPwAAQD8AAAA/AABAPwAAAD8AAEA/AAAAPwAAQD8AAAA/AABAP/9f/9//X//fAADAPgAAYD8AAMA+AABgPwAAwD4AAGA/AADAPgAAYD8AAMA+AABgPwAAwD4AAGA//z//v/8//78AAIA+AABAPwAAgD4AAEA/AACAPgAAQD8AAIA+AABAPwAAgD4AAEA/AACAPgAAQD//X//f/1//3wAAwD4AAGA/AADAPgAAYD8AAMA+AABgPwAAwD4AAGA/AADAPgAAYD8AAMA+AABgP/9f/7//X/+/AADAPgAAQD8AAMA+AABAPwAAwD4AAEA/AADAPgAAQD8AAMA+AABAPwAAwD4AAEA//z//3/8//98AAIA+AABgPwAAgD4AAGA/AACAPgAAYD8AAIA+AABgPwAAgD4AAGA/AACAPgAAYD//P////z///wAAgD4AAIA/AACAPgAAgD8AAIA+AACAPwAAgD4AAIA/AACAPgAAgD8AAIA+AACAP/8f/9//H//fAAAAPgAAYD8AAAA+AABgPwAAAD4AAGA/AAAAPgAAYD8AAAA+AABgPwAAAD4AAGA//x////8f//8AAAA+AACAPwAAAD4AAIA/AAAAPgAAgD8AAAA+AACAPwAAAD4AAIA/AAAAPgAAgD//P//f/z//3wAAgD4AAGA/AACAPgAAYD8AAIA+AABgPwAAgD4AAGA/AACAPgAAYD8AAIA+AABgP/9f/9//X//fAADAPgAAYD8AAMA+AABgPwAAwD4AAGA/AADAPgAAYD8AAMA+AABgPwAAwD4AAGA//z////8///8AAIA+AACAPwAAgD4AAIA/AACAPgAAgD8AAIA+AACAPwAAgD4AAIA/AACAPgAAgD//P//f/z//3wAAgD4AAGA/AACAPgAAYD8AAIA+AABgPwAAgD4AAGA/AACAPgAAYD8AAIA+AABgP/9f////X///AADAPgAAgD8AAMA+AACAPwAAwD4AAIA/AADAPgAAgD8AAMA+AACAPwAAwD4AAIA/"),
+"format": 34900799991,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_u52a3"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAD//wAA////P/////8AAP8///8AAAAA/z//////////PwAAAAD///5//////////n///wAA///+fwAA//////5/AAAAAAAA/z8AAP//////PwAAAAD///8/AAD//wAA/z8AAP////8AAP////8AAAAA////////AAAAAP//AAAAAAAAAAAAAP////8AAP///////wAAAAD//wAAAAD//////3////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f////3////9/////f////3////9/////f////3////9//7//f/+//3//v/9//7//f/8//3//P/9//z//f/8/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ts5gf")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v6wq0"]
+albedo_texture = ExtResource("1_pvhde")
+texture_filter = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_e5syw"]
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 50, 75, 25),
+"format": 34900799489,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABAABAAMAAgAFAAAABQADAAAAAgAEAAYAAgAGAAUABAADAAcABgAEAAcABQAHAAMABgAHAAUA"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAAAAP////8AAP//AAD//wAAAAAAAP//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_gbbp4"]
+resource_name = "Sketchfab_Scene_cube_4_plants-vs-zombies-modern-day-zombie_png_0"
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 50, 75, 25),
+"attribute_data": PackedByteArray("/0//f/9P/38AAKA+AAAAPwAAoD4AAAA/AACgPgAAAD8AAKA+AAAAPwAAoD4AAAA/AACgPgAAAD//b/+v/2//rwAA4D4AADA/AADgPgAAMD8AAOA+AAAwPwAA4D4AADA/AADgPgAAMD8AAOA+AAAwP/9v/3//b/9/AADgPgAAAD8AAOA+AAAAPwAA4D4AAAA/AADgPgAAAD8AAOA+AAAAPwAA4D4AAAA//0//r/9P/68AAKA+AAAwPwAAoD4AADA/AACgPgAAMD8AAKA+AAAwPwAAoD4AADA/AACgPgAAMD//P/9//z//fwAAgD4AAAA/AACAPgAAAD8AAIA+AAAAPwAAgD4AAAA/AACAPgAAAD8AAIA+AAAAP/9P/6//T/+vAACgPgAAMD8AAKA+AAAwPwAAoD4AADA/AACgPgAAMD8AAKA+AAAwPwAAoD4AADA//0//f/9P/38AAKA+AAAAPwAAoD4AAAA/AACgPgAAAD8AAKA+AAAAPwAAoD4AAAA/AACgPgAAAD//P/+v/z//rwAAgD4AADA/AACAPgAAMD8AAIA+AAAwPwAAgD4AADA/AACAPgAAMD8AAIA+AAAwP/9//3//f/9/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA//5//r/+f/68AACA/AAAwPwAAID8AADA/AAAgPwAAMD8AACA/AAAwPwAAID8AADA/AAAgPwAAMD//n/9//5//fwAAID8AAAA/AAAgPwAAAD8AACA/AAAAPwAAID8AAAA/AAAgPwAAAD8AACA/AAAAP/9//6//f/+vAAAAPwAAMD8AAAA/AAAwPwAAAD8AADA/AAAAPwAAMD8AAAA/AAAwPwAAAD8AADA//2//f/9v/38AAOA+AAAAPwAA4D4AAAA/AADgPgAAAD8AAOA+AAAAPwAA4D4AAAA/AADgPgAAAD//f/+v/3//rwAAAD8AADA/AAAAPwAAMD8AAAA/AAAwPwAAAD8AADA/AAAAPwAAMD8AAAA/AAAwP/9//3//f/9/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAA//2//r/9v/68AAOA+AAAwPwAA4D4AADA/AADgPgAAMD8AAOA+AAAwPwAA4D4AADA/AADgPgAAMD//b/+//2//vwAA4D4AAEA/AADgPgAAQD8AAOA+AABAPwAA4D4AAEA/AADgPgAAQD8AAOA+AABAP/9P/6//T/+vAACgPgAAMD8AAKA+AAAwPwAAoD4AADA/AACgPgAAMD8AAKA+AAAwPwAAoD4AADA//0//v/9P/78AAKA+AABAPwAAoD4AAEA/AACgPgAAQD8AAKA+AABAPwAAoD4AAEA/AACgPgAAQD//b/+v/2//rwAA4D4AADA/AADgPgAAMD8AAOA+AAAwPwAA4D4AADA/AADgPgAAMD8AAOA+AAAwP/+P/6//j/+vAAAQPwAAMD8AABA/AAAwPwAAED8AADA/AAAQPwAAMD8AABA/AAAwPwAAED8AADA//2//v/9v/78AAOA+AABAPwAA4D4AAEA/AADgPgAAQD8AAOA+AABAPwAA4D4AAEA/AADgPgAAQD//b/+v/2//rwAA4D4AADA/AADgPgAAMD8AAOA+AAAwPwAA4D4AADA/AADgPgAAMD8AAOA+AAAwP/+P/7//j/+/AAAQPwAAQD8AABA/AABAPwAAED8AAEA/AAAQPwAAQD8AABA/AABAPwAAED8AAEA/"),
+"format": 34900799991,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_u52a3"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAD//wAA////P/////8AAP8///8AAAAA/z//////////PwAAAAD///5//////////n///wAA///+fwAA//////5/AAAAAAAA/z8AAP//////PwAAAAD///8/AAD//wAA/z8AAP////8AAP////8AAAAA////////AAAAAP//AAAAAAAAAAAAAP////8AAP///////wAAAAD//wAAAAD//////3////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f////3////9/////f////3////9/////f////3////9//7//f/+//3//v/9//7//f/8//3//P/9//z//f/8/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_e5syw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y7x7x"]
+albedo_texture = ExtResource("1_pvhde")
+texture_filter = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_if6t8"]
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"format": 34900799489,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABAABAAMAAgAFAAAABQADAAAAAgAEAAYAAgAGAAUABAADAAcABgAEAAcABQAHAAMABgAHAAUA"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAAAAP////8AAP//AAD//wAAAAAAAP//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_5d5o4"]
+resource_name = "Sketchfab_Scene_cube_3_plants-vs-zombies-modern-day-zombie_png_0"
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"attribute_data": PackedByteArray("/48AAP+PAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAD/n/8v/5//LwAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPv+fAAD/nwAAAAAgPwAAAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAAAACA/AAAAAAAAID8AAAAA/4//L/+P/y8AABA/AABAPgAAED8AAEA+AAAQPwAAQD4AABA/AABAPgAAED8AAEA+AAAQPwAAQD7/fwAA/38AAAAAAD8AAAAAAAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAAAAAAPwAAAAAAAAA/AAAAAP+P/y//j/8vAAAQPwAAQD4AABA/AABAPgAAED8AAEA+AAAQPwAAQD4AABA/AABAPgAAED8AAEA+/48AAP+PAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAD/f/8v/3//LwAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPv+vAAD/rwAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAA/7//L/+//y8AAEA/AABAPgAAQD8AAEA+AABAPwAAQD4AAEA/AABAPgAAQD8AAEA+AABAPwAAQD7/vwAA/78AAAAAQD8AAAAAAABAPwAAAAAAAEA/AAAAAAAAQD8AAAAAAABAPwAAAAAAAEA/AAAAAP+v/y//r/8vAAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+/58AAP+fAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAD/r/8v/6//LwAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPv+vAAD/rwAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAA/5//L/+f/y8AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD7/n/8//5//PwAAID8AAIA+AAAgPwAAgD4AACA/AACAPgAAID8AAIA+AAAgPwAAgD4AACA/AACAPv+P/y//j/8vAAAQPwAAQD4AABA/AABAPgAAED8AAEA+AAAQPwAAQD4AABA/AABAPgAAED8AAEA+/4//P/+P/z8AABA/AACAPgAAED8AAIA+AAAQPwAAgD4AABA/AACAPgAAED8AAIA+AAAQPwAAgD7/n/8v/5//LwAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPv+v/y//r/8vAAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+/5//P/+f/z8AACA/AACAPgAAID8AAIA+AAAgPwAAgD4AACA/AACAPgAAID8AAIA+AAAgPwAAgD7/n/8v/5//LwAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPv+v/z//r/8/AAAwPwAAgD4AADA/AACAPgAAMD8AAIA+AAAwPwAAgD4AADA/AACAPgAAMD8AAIA+"),
+"format": 34900799991,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_u52a3"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAD//wAA////P/////8AAP8///8AAAAA/z//////////PwAAAAD///5//////////n///wAA///+fwAA//////5/AAAAAAAA/z8AAP//////PwAAAAD///8/AAD//wAA/z8AAP////8AAP////8AAAAA////////AAAAAP//AAAAAAAAAAAAAP////8AAP///////wAAAAD//wAAAAD//////3////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f////3////9/////f////3////9/////f////3////9//7//f/+//3//v/9//7//f/8//3//P/9//z//f/8/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_if6t8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2107x"]
+albedo_texture = ExtResource("1_pvhde")
+texture_filter = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_q4kiy"]
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"format": 34900799489,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABAABAAMAAgAFAAAABQADAAAAAgAEAAYAAgAGAAUABAADAAcABgAEAAcABQAHAAMABgAHAAUA"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAAAAAAAAAP//AAAAAAAAAAAAAAAA/////wAAAAAAAP////8AAP//AAD//wAAAAAAAP//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jxiyu"]
+resource_name = "Sketchfab_Scene_cube_2_plants-vs-zombies-modern-day-zombie_png_0"
+_surfaces = [{
+"aabb": AABB(-18.75, 0, -18.75, 25, 75, 25),
+"attribute_data": PackedByteArray("/58AAP+fAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAD/j/8v/4//LwAAED8AAEA+AAAQPwAAQD4AABA/AABAPgAAED8AAEA+AAAQPwAAQD4AABA/AABAPv+PAAD/jwAAAAAQPwAAAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAAAABA/AAAAAAAAED8AAAAA/5//L/+f/y8AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD7/rwAA/68AAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAP+f/y//n/8vAAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+/58AAP+fAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAAAACA/AAAAAAAAID8AAAAAAAAgPwAAAAD/r/8v/6//LwAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPv+/AAD/vwAAAABAPwAAAAAAAEA/AAAAAAAAQD8AAAAAAABAPwAAAAAAAEA/AAAAAAAAQD8AAAAA/6//L/+v/y8AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD7/rwAA/68AAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAAAAMD8AAAAAAAAwPwAAAAAAADA/AAAAAP+//y//v/8vAABAPwAAQD4AAEA/AABAPgAAQD8AAEA+AABAPwAAQD4AAEA/AABAPgAAQD8AAEA+/48AAP+PAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAAAABA/AAAAAAAAED8AAAAAAAAQPwAAAAD/f/8v/3//LwAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPgAAAD8AAEA+AAAAPwAAQD4AAAA/AABAPv9/AAD/fwAAAAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAAAAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAA/4//L/+P/y8AABA/AABAPgAAED8AAEA+AAAQPwAAQD4AABA/AABAPgAAED8AAEA+AAAQPwAAQD7/j/8//4//PwAAED8AAIA+AAAQPwAAgD4AABA/AACAPgAAED8AAIA+AAAQPwAAgD4AABA/AACAPv+f/y//n/8vAAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+/5//P/+f/z8AACA/AACAPgAAID8AAIA+AAAgPwAAgD4AACA/AACAPgAAID8AAIA+AAAgPwAAgD7/j/8v/4//LwAAED8AAEA+AAAQPwAAQD4AABA/AABAPgAAED8AAEA+AAAQPwAAQD4AABA/AABAPv+f/y//n/8vAAAgPwAAQD4AACA/AABAPgAAID8AAEA+AAAgPwAAQD4AACA/AABAPgAAID8AAEA+/6//P/+v/z8AADA/AACAPgAAMD8AAIA+AAAwPwAAgD4AADA/AACAPgAAMD8AAIA+AAAwPwAAgD7/r/8v/6//LwAAMD8AAEA+AAAwPwAAQD4AADA/AABAPgAAMD8AAEA+AAAwPwAAQD4AADA/AABAPv+f/z//n/8/AAAgPwAAgD4AACA/AACAPgAAID8AAIA+AAAgPwAAgD4AACA/AACAPgAAID8AAIA+"),
+"format": 34900799991,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_u52a3"),
+"name": "plants-vs-zombies-modern-day-zombie.png",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("//8AAAAA//8AAP//AAD//wAAAAAAAP///////wAA/////wAA//////////8AAP////8AAAAA/////////////wAAAAD//////////////////wAA/////wAA////////AAAAAAAA//8AAP///////wAAAAD/////AAD//wAA//8AAP//////v/////8AAP+//////////78AAP//AAD/vwAAAAAAAP8///8AAP///z///wAAAAD/PwAAAAD///8/////f////3////9/////f/+//3//v/9//7//f/+//3//f/9//3//f/9//3//f/9//z//f/8//3//P/9//z//f////3////9/////f////38AAP9/AAD/fwAA/38AAP9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_q4kiy")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w7gdv"]
+albedo_texture = ExtResource("1_pvhde")
+texture_filter = 0
+
+[sub_resource type="Animation" id="Animation_y2eja"]
+resource_name = "attack"
+length = 1.9999999
+loop_mode = 1
+step = 0.3343
+tracks/0/type = "position_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/head")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, -75, -6.25, 0.5, 1, 0, -75, -31.249996, 0.73333335, 1, 0, -75, -7.916664, 0.76666665, 1, 0, -75, -7.9166665, 1.0333333, 1, 0, -75, -27.916666, 1.2333333, 1, 0, -75, -7.916666, 1.2666667, 1, 0, -75, -7.916664, 1.5333333, 1, 0, -75, -27.916668, 1.7333333, 1, 0, -75, -7.9166684, 1.7666667, 1, 0, -75, -7.916662, 1.9999999, 1, 0, -75, -31.25)
+tracks/1/type = "position_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 37.5, 62.5, -12.5, 0.5, 1, 37.5, 62.5, -12.5, 1.0333333, 1, 43.333332, 82.916664, -9.583333, 1.5333333, 1, 37.916668, 63.958332, -12.291667, 1.9999999, 1, 43.75, 84.375, -9.375)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0.6755902, 0, 0, 0.7372773, 0.5, 1, 0.6755902, 1.3101061e-08, -4.9504156e-09, 0.7372773, 0.73333335, 1, 0.6684838, 0.102234066, -0.038745336, 0.7356469, 0.96666664, 1, 0.6473098, 0.2024258, -0.07741865, 0.73076695, 1.0333333, 1, 0.6473098, 0.20242578, -0.07741864, 0.73076695, 1.2666667, 1, 0.6684838, 0.10223405, -0.038745325, 0.7356469, 1.5, 1, 0.6755902, 0, 0, 0.7372773, 1.7333333, 1, 0.6684838, 0.10223407, -0.038745336, 0.7356469, 1.9666667, 1, 0.64724976, 0.20240931, -0.07742667, 0.73082376, 1.9999999, 1, 0.6431582, 0.21645463, -0.08293327, 0.7298062)
+tracks/3/type = "position_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, -37.5, 62.5, -12.5, 0.53333336, 1, -43.333332, 65.416664, -9.583334, 1.0333333, 1, -37.916668, 62.708332, -12.291667, 1.5333333, 1, -43.333332, 65.416664, -9.583333, 1.9999999, 1, -37.5, 62.5, -12.5)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0.6755902, 0, 0, 0.7372773, 0.23333333, 1, 0.6745854, -0.047508184, 0.09846816, 0.7300559, 0.5, 1, 0.6709741, -0.10148294, 0.20840283, 0.70431757, 0.76666665, 1, 0.6745854, -0.047508176, 0.09846815, 0.7300559, 1, 1, 0.6755902, -1.2146815e-08, 2.5239489e-08, 0.7372773, 1.2333333, 1, 0.6745854, -0.047508195, 0.09846818, 0.7300559, 1.5, 1, 0.6709741, -0.10148295, 0.20840284, 0.70431757, 1.7666667, 1, 0.6745854, -0.047508173, 0.09846814, 0.7300559, 1.9999999, 1, 0.6755902, 0, 0, 0.7372773)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, -0.3826835, 0, 0, 0.9238796)
+tracks/6/type = "scale_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/right leg")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/8/type = "rotation_3d"
+tracks/8/imported = true
+tracks/8/enabled = true
+tracks/8/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/left leg")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_nnm0l"]
+resource_name = "idle"
+length = 1.9999999
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/right leg")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.00095155195, -0.04360901, 0.021794122, 0.99881047)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/left leg")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0.00095155195, 0.04360901, -0.021794122, 0.99881047)
+tracks/2/type = "position_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 37.5, 62.5, -6.25)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, 0.7071068)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, -37.5, 62.5, -6.25)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, 0.7071068)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "scale_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 1, 1, 1, 1.0333333, 1, 1, 0.971, 1, 1.9999999, 1, 1, 1, 1)
+tracks/8/type = "position_3d"
+tracks/8/imported = true
+tracks/8/enabled = true
+tracks/8/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/head")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = PackedFloat32Array(0, 1, 0, -75, -6.25)
+
+[sub_resource type="Animation" id="Animation_lsnb3"]
+resource_name = "walk"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/right leg")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.13049513, 0.0028474138, 0.021628255, 0.9912089, 0.36666667, 1, 0.026897503, 0.00058690563, 0.021806989, 0.99940014, 0.4, 1, 0.017448246, 0.0003807221, 0.021811562, 0.99960977, 0.43333334, 1, 0.00799743, 0.00017450454, 0.021814188, 0.99973005, 0.46666667, 1, -0.0014541006, -3.172859e-05, 0.021814862, 0.999761, 0.5, 1, -0.010905502, -0.0002379589, 0.021813586, 0.9997026, 1.0333333, 1, -0.14273891, -0.0031145741, 0.021591403, 0.98951995, 1.4333333, 1, -0.02980453, -0.00065033714, 0.02180519, 0.9993177, 1.4666667, 1, -0.020355897, -0.00044416726, 0.021810364, 0.9995549, 1.5, 1, -0.010905478, -0.00023795837, 0.021813586, 0.9997026, 1.5333333, 1, -0.001454085, -3.1728247e-05, 0.021814862, 0.999761, 1.5666667, 1, 0.007997471, 0.00017450545, 0.021814186, 0.99973005, 1.6, 1, 0.01744828, 0.00038072283, 0.021811562, 0.99960977, 2.0333333, 1, 0.121118665, 0.0026428187, 0.021654207, 0.9923983)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/left leg")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, -0.17360686, 0.003788115, -0.021483468, 0.9845734, 0.5, 1, -0.03271129, 0.0007137629, -0.021803206, 0.99922675, 0.53333336, 1, -0.023263406, 0.0005076093, -0.021808978, 0.99949133, 0.56666666, 1, -0.0138134565, 0.00030141068, -0.021812802, 0.9996666, 0.6, 1, -0.0043622567, 9.518478e-05, -0.021814678, 0.9997525, 0.6333333, 1, 0.0050893156, -0.00011104927, -0.021814601, 0.99974906, 0.6666667, 1, 0.01454045, -0.00031727375, -0.021812577, 0.99965626, 1.0333333, 1, 0.0994408, -0.002169806, -0.021706708, 0.9948043, 1.3, 1, 0.02399026, -0.00052346935, -0.021808604, 0.99947417, 1.3333334, 1, 0.01454041, -0.00031727285, -0.021812577, 0.99965626, 1.3666667, 1, 0.0050892914, -0.000111048736, -0.021814601, 0.99974906, 1.4, 1, -0.0043622814, 9.5185314e-05, -0.021814678, 0.9997525, 1.4333333, 1, -0.013813464, 0.00030141085, -0.021812802, 0.9996666, 2.0333333, 1, -0.16429119, 0.0035848464, -0.02151832, 0.98617065)
+tracks/2/type = "position_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 37.5, 62.5, -12.5)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0.72236395, -2.5062034e-18, -2.3991679e-18, 0.69151306, 0.033333335, 1, 0.72135746, 0, 0, 0.69256294, 0.2, 1, 0.7163019, 1.2425858e-18, 1.2104735e-18, 0.69779044, 0.23333333, 1, 0.7152863, 0, 0, 0.6988315, 0.5, 1, 0.7071068, 2.7417378e-25, 2.7417378e-25, 0.7071068, 1.0666667, 1, 0.7081345, 0, 0, 0.7060776, 1.1333333, 1, 0.7091607, -2.1216733e-36, 2.1340528e-36, 0.7050469, 1.2, 1, 0.71018535, 0, 0, 0.7040147, 1.2666667, 1, 0.7112086, 0, 0, 0.70298105, 1.3333334, 1, 0.71223027, 0, 0, 0.7019459, 1.4, 1, 0.71325046, 0, 0, 0.70090926, 1.4666667, 1, 0.7142691, 0, 0, 0.6998712, 1.5333333, 1, 0.7152863, -1.55103e-19, -1.5153493e-19, 0.6988315, 1.6, 1, 0.7163019, 0, 0, 0.69779044, 1.6666666, 1, 0.7173161, 0, 0, 0.6967479, 1.7333333, 1, 0.7183287, 0, 0, 0.69570386, 1.8333334, 1, 0.7198448, 0, 0, 0.69413507, 1.9333333, 1, 0.72135746, 0, 0, 0.69256294, 2, 1, 0.72236395, -2.5061945e-18, -2.3991594e-18, 0.6915131, 2.2, 1, 0.7163019, 4.1996735e-36, -4.3110854e-36, 0.69779044, 2.2333333, 1, 0.7152863, 0, 0, 0.6988315, 2.5, 1, 0.7071068, 0, 0, 0.7071068, 3, 1, 0.7071068, 2.4532696e-18, 2.4532696e-18, 0.7071068)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, -37.5, 62.5, -12.5)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0.6755902, -2.3439244e-18, -2.5579446e-18, 0.7372773, 0.5, 1, 0.7071068, 2.7457223e-25, 2.737747e-25, 0.7071068, 0.53333336, 1, 0.7081345, 3.0710437e-19, 3.0621234e-19, 0.7060776, 0.76666665, 1, 0.7152863, 0, 0, 0.6988315, 0.8, 1, 0.7163019, 4.1996735e-36, -4.3110854e-36, 0.69779044, 1, 1, 0.72236395, 2.5061989e-18, 2.3991635e-18, 0.69151306, 1.0666667, 1, 0.7193398, 0, 0, 0.6946584, 1.3, 1, 0.7086478, 0, 0, 0.7055624, 1.5666667, 1, 0.6962261, 0, 0, 0.7178226, 1.7, 1, 0.6899355, 0, 0, 0.72387093, 1.7333333, 1, 0.68835455, 0, 0, 0.7253744, 2, 1, 0.6755902, -2.343916e-18, -2.5579355e-18, 0.7372773, 2.5, 1, 0.7071068, 0, 0, 0.7071068, 2.5333333, 1, 0.7081345, 1.5355219e-19, 1.5310617e-19, 0.7060776, 2.7666667, 1, 0.7152863, 0, 0, 0.6988315, 2.8, 1, 0.7163019, 4.1996735e-36, -4.3110854e-36, 0.69779044, 3, 1, 0.72236395, 2.5062034e-18, 2.3991679e-18, 0.69151306)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, -0.021814885, 0.999762, 0.26666668, 1, 0, 0, -0.010180911, 0.99994826, 0.3, 1, 0, 0, -0.008726534, 0.9999619, 0.36666667, 1, 0, 0, -0.0058177304, 0.9999831, 0.4, 1, 0, 0, -0.004363308, 0.99999046, 0.43333334, 1, 0, 0, -0.002908877, 0.99999577, 0.46666667, 1, 0, 0, -0.0014544395, 0.9999989, 0.5, 1, 0, 0, 1.300371e-09, 1, 0.53333336, 1, 0, 0, 0.0014544427, 0.9999989, 0.56666666, 1, 0, 0, 0.002908879, 0.99999577, 0.6, 1, 0, 0, 0.0043633115, 0.99999046, 0.7, 1, 0, 0, 0.008726536, 0.9999619, 0.73333335, 1, 0, 0, 0.010180914, 0.99994826, 0.76666665, 1, 0, 0, 0.011635266, 0.9999323, 0.8, 1, 0, 0, 0.013089597, 0.99991435, 1.0333333, 1, 0, 0, 0.020360766, 0.9997927, 1.2666667, 1, 0, 0, 0.010180911, 0.99994826, 1.3, 1, 0, 0, 0.008726535, 0.9999619, 1.3666667, 1, 0, 0, 0.0058177286, 0.9999831, 1.4, 1, 0, 0, 0.0043633077, 0.99999046, 1.4333333, 1, 0, 0, 0.0029088778, 0.99999577, 1.4666667, 1, 0, 0, 0.0014544365, 0.9999989, 1.5, 1, 0, 0, -2.7888292e-09, 1, 1.5333333, 1, 0, 0, -0.001454442, 0.9999989, 1.5666667, 1, 0, 0, -0.0029088834, 0.99999577, 1.6, 1, 0, 0, -0.0043633133, 0.99999046, 1.7, 1, 0, 0, -0.008726541, 0.9999619, 1.7333333, 1, 0, 0, -0.010180916, 0.99994826, 1.7666667, 1, 0, 0, -0.011635268, 0.9999323, 1.8, 1, 0, 0, -0.013089596, 0.99991435, 2.0333333, 1, 0, 0, -0.020360764, 0.9997927, 2.2666667, 1, 0, 0, -0.010180912, 0.99994826, 2.3, 1, 0, 0, -0.008726536, 0.9999619, 2.3666666, 1, 0, 0, -0.005817736, 0.9999831, 2.4, 1, 0, 0, -0.0043633054, 0.99999046, 2.4333334, 1, 0, 0, -0.0029088757, 0.99999577, 2.4666667, 1, 0, 0, -0.00145444, 0.9999989, 2.5, 1, 0, 0, -1.1563435e-09, 1, 2.5333333, 1, 0, 0, 0.0014544382, 0.9999989, 2.5666666, 1, 0, 0, 0.0029088745, 0.99999577, 2.6, 1, 0, 0, 0.0043633045, 0.99999046, 2.7, 1, 0, 0, 0.008726537, 0.9999619, 2.7333333, 1, 0, 0, 0.010180913, 0.99994826, 2.7666667, 1, 0, 0, 0.011635265, 0.9999323, 2.8, 1, 0, 0, 0.013089594, 0.99991435, 2.9666667, 1, 0, 0, 0.020360772, 0.99979275, 3, 1, 0, 0, 0.021814886, 0.9997621)
+tracks/7/type = "scale_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 1, 1, 1)
+tracks/8/type = "position_3d"
+tracks/8/imported = true
+tracks/8/enabled = true
+tracks/8/path = NodePath("Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/head")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = PackedFloat32Array(0, 1, 0, -75, -6.25)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bmlxk"]
+_data = {
+&"attack": SubResource("Animation_y2eja"),
+&"idle": SubResource("Animation_nnm0l"),
+&"walk": SubResource("Animation_lsnb3")
+}
+
+[node name="Sketchfab_Scene" type="Node3D"]
+
+[node name="Sketchfab_model" type="Node3D" parent="."]
+transform = Transform3D(1.582048, 0, 0, 0, 3.5128524e-16, 1.582048, 0, -1.582048, 3.5128524e-16, 0, 0, 0)
+
+[node name="b11a613f9d9f4180aeabc426168d1d1c_fbx" type="Node3D" parent="Sketchfab_model"]
+transform = Transform3D(0.01, 0, 0, 0, 0, -0.01, 0, 0.01, 0, 0, 0, 0)
+
+[node name="Object_2" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx"]
+
+[node name="RootNode" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2"]
+
+[node name="right leg" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.5, 75, -6.25)
+
+[node name="cube_1" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/right leg"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, -75, 6.25)
+
+[node name="cube_1_plants-vs-zombies-modern-day-zombie_png_0" type="MeshInstance3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/right leg/cube_1"]
+mesh = SubResource("ArrayMesh_rtfee")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_pvhde")
+
+[node name="left leg" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.5, 75, -6.25)
+
+[node name="cube" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/left leg"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, -75, 6.25)
+
+[node name="cube_plants-vs-zombies-modern-day-zombie_png_0" type="MeshInstance3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/left leg/cube"]
+mesh = SubResource("ArrayMesh_yp8ul")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_33pa1")
+
+[node name="bone" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode"]
+transform = Transform3D(1, 0, 0, 0, 0.7071067, 0.7071068, 0, -0.7071068, 0.7071067, 0, 75, 6.25)
+
+[node name="head" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -75, -10.918364)
+
+[node name="cube_5" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/head"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.75, 150, -25)
+
+[node name="cube_5_plants-vs-zombies-modern-day-zombie_png_0" type="MeshInstance3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/head/cube_5"]
+mesh = SubResource("ArrayMesh_00osp")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_v6wq0")
+
+[node name="body" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -75, -6.25)
+
+[node name="cube_4" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.25, 75, 0)
+
+[node name="cube_4_plants-vs-zombies-modern-day-zombie_png_0" type="MeshInstance3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/body/cube_4"]
+mesh = SubResource("ArrayMesh_gbbp4")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_y7x7x")
+
+[node name="right arm" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone"]
+transform = Transform3D(0.98357093, 0.16093013, 0.08179022, 0.06629791, 0.09939501, -0.99283695, -0.16790688, 0.9819481, 0.08709271, 40.37198, 72.55192, -11.064012)
+
+[node name="cube_3" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, -75, 6.25)
+
+[node name="cube_3_plants-vs-zombies-modern-day-zombie_png_0" type="MeshInstance3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/right arm/cube_3"]
+mesh = SubResource("ArrayMesh_5d5o4")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_2107x")
+
+[node name="left arm" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone"]
+transform = Transform3D(0.9589464, -0.27101293, 0.08350958, 0.10244155, 0.056453384, -0.9931358, 0.26443827, 0.96091884, 0.08189875, -40.87802, 64.18901, -10.810988)
+
+[node name="cube_2" type="Node3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, -75, 6.25)
+
+[node name="cube_2_plants-vs-zombies-modern-day-zombie_png_0" type="MeshInstance3D" parent="Sketchfab_model/b11a613f9d9f4180aeabc426168d1d1c_fbx/Object_2/RootNode/bone/left arm/cube_2"]
+mesh = SubResource("ArrayMesh_jxiyu")
+skeleton = NodePath("")
+surface_material_override/0 = SubResource("StandardMaterial3D_w7gdv")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_bmlxk")
+}

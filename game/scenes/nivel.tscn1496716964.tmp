@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxsipuj0mhftv"]
+
+[ext_resource type="Script" uid="uid://b6u6lnwmshnyw" path="res://scripts/camera.gd" id="1_ul41a"]
+[ext_resource type="PackedScene" uid="uid://cpd5y0hbvbipo" path="res://escenas/mapa.tscn" id="3_xkxn8"]
+
+[node name="Nivel" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+script = ExtResource("1_ul41a")
+ray_length = null
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D"]
+collide_with_areas = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Camera3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.81915206, 0.57357645, 0, -0.57357645, 0.81915206, 0, 4, 3)
+shadow_enabled = true
+
+[node name="Map" parent="." instance=ExtResource("3_xkxn8")]

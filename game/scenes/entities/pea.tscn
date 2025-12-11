@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://bc6gn1vm1ebv2"]
+
+[ext_resource type="PackedScene" uid="uid://b3ufjv3rqw8xl" path="res://models/peashooter/pea/model.glb" id="1_6ismf"]
+[ext_resource type="Script" uid="uid://dl2ms36ovyvmk" path="res://scripts/pea.gd" id="1_11xev"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6ismf"]
+size = Vector3(0.5, 0.5, 0.5)
+
+[node name="Pea" type="Area3D"]
+collision_layer = 4
+collision_mask = 4
+input_ray_pickable = false
+script = ExtResource("1_11xev")
+
+[node name="blockbench_export" parent="." instance=ExtResource("1_6ismf")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, -0.07404689, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_6ismf")
+debug_color = Color(0.60327816, 0.36754933, 1, 0.41960785)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

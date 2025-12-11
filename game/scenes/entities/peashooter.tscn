@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://coq1m08oeumyu"]
+
+[ext_resource type="PackedScene" uid="uid://bq3ah7ugu05f7" path="res://models/peashooter/peashooterMine.gltf" id="1_0th2j"]
+[ext_resource type="Script" uid="uid://csifpf63yr8oc" path="res://scripts/peashooter.gd" id="2_y73wn"]
+[ext_resource type="Script" uid="uid://b54wltk3kkouj" path="res://scenes/entities/peashooter_player.gd" id="3_pg4lh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bdp5y"]
+size = Vector3(0.5, 1.128, 0.5)
+
+[node name="Peashooter" node_paths=PackedStringArray("animacion") instance=ExtResource("1_0th2j")]
+script = ExtResource("2_y73wn")
+animacion = NodePath("AnimationPlayer")
+
+[node name="hoja1" parent="." index="2"]
+transform = Transform3D(0.9914449, 0.13052619, 0, -0.13052619, 0.9914449, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="hoja3" parent="." index="4"]
+transform = Transform3D(0.9914449, -0.13052619, 0, 0.13052619, 0.9914449, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="AnimationPlayer" parent="." index="8"]
+speed_scale = 0.87
+
+[node name="Hitbox" type="Area3D" parent="." index="9"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6266704, 0)
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00012207031, -0.06414795, -0.061706543)
+shape = SubResource("BoxShape3D_bdp5y")
+debug_color = Color(0.37, 0.7584999, 1, 1)
+
+[node name="RayCast3D" type="RayCast3D" parent="." index="10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0.61805344, 0)
+target_position = Vector3(0, 0, -1)
+collision_mask = 4
+debug_shape_custom_color = Color(0.6696689, 0.9254356, 0, 1)
+debug_shape_thickness = 5
+
+[node name="Timer" type="Timer" parent="." index="11"]
+
+[node name="Marker3D" type="Marker3D" parent="." index="12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6252953, -0.4701324)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." index="13"]
+script = ExtResource("3_pg4lh")

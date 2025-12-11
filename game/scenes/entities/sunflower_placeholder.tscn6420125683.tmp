@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://c0fm4dvt58afd"]
+
+[ext_resource type="PackedScene" uid="uid://c4ks38nvvpb3p" path="res://models/sunflower/source/sunflower.gltf" id="1_hu1fl"]
+[ext_resource type="Script" uid="uid://bw34iio0hvj7j" path="res://scripts/sunflower_placeholder.gd" id="2_rypl3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rypl3"]
+size = Vector3(0.5, 1.128, 0.5)
+
+[node name="Sunflower" instance=ExtResource("1_hu1fl")]
+script = ExtResource("2_rypl3")
+
+[node name="bone2" parent="Node" index="2"]
+transform = Transform3D(1, 0, 0, 0, 0.9999619, -0.008726535, 0, 0.008726535, 0.9999619, 0, 0.0625, 0)
+
+[node name="bone3" parent="Node" index="3"]
+transform = Transform3D(1, 0, 0, 0, 0.9914449, 0.13052619, 0, -0.13052619, 0.9914449, 0, 0.265625, 0.078125)
+
+[node name="AnimationPlayer" parent="." index="1"]
+speed_scale = 1.5
+
+[node name="Timer" type="Timer" parent="." index="2"]
+
+[node name="Area3D" type="Area3D" parent="." index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6266704, 0)
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00012207031, -0.06414795, -0.061706543)
+shape = SubResource("BoxShape3D_rypl3")
+debug_color = Color(0.37, 0.7584999, 1, 1)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpd5y0hbvbipo"]
+
+[ext_resource type="Script" uid="uid://dikm055j3vvqm" path="res://scripts/map.gd" id="1_a56od"]
+
+[node name="Map" type="Node3D"]
+script = ExtResource("1_a56od")

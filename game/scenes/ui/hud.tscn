@@ -1,0 +1,57 @@
+[gd_scene load_steps=9 format=3 uid="uid://bev016xpc15bo"]
+
+[ext_resource type="PackedScene" uid="uid://dhybqjqocvduu" path="res://scenes/ui/sun_label.tscn" id="1_lhg4a"]
+[ext_resource type="PackedScene" uid="uid://3cqihtac0mn7" path="res://scenes/ui/seed_card.tscn" id="1_m5lxu"]
+[ext_resource type="Texture2D" uid="uid://dxpjuh2hs1rsj" path="res://assets/seeds/Sunflower-card.png" id="2_0sskl"]
+[ext_resource type="Texture2D" uid="uid://dunpxnka78ux0" path="res://assets/seeds/Peashooter-card.png" id="4_dda1n"]
+[ext_resource type="Texture2D" uid="uid://s7shhsn84swg" path="res://assets/seeds/Sunflower-card_disable.png" id="4_h022r"]
+[ext_resource type="PackedScene" uid="uid://coq1m08oeumyu" path="res://scenes/entities/peashooter.tscn" id="4_hrvm2"]
+[ext_resource type="PackedScene" uid="uid://c0fm4dvt58afd" path="res://scenes/entities/sunflower_placeholder.tscn" id="5_h022r"]
+[ext_resource type="Texture2D" uid="uid://cr6ssjd06l78a" path="res://assets/seeds/Peashooter-card_disable.png" id="7_4jqwt"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 45.0
+offset_bottom = 45.0
+
+[node name="CartasSemillas" type="Panel" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_right = 500.0
+offset_bottom = 80.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CartasSemillas"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Soles" parent="CartasSemillas/HBoxContainer" instance=ExtResource("1_lhg4a")]
+layout_mode = 2
+
+[node name="SemillaGirasol" parent="CartasSemillas/HBoxContainer" instance=ExtResource("1_m5lxu")]
+layout_mode = 2
+_texture_normal = ExtResource("2_0sskl")
+_texture_disabled = ExtResource("4_h022r")
+_texture_focused = ExtResource("4_h022r")
+cooldown = 5.0
+cost = 50
+_plant = ExtResource("5_h022r")
+
+[node name="SemillaLanzaguisantes" parent="CartasSemillas/HBoxContainer" instance=ExtResource("1_m5lxu")]
+layout_mode = 2
+_texture_normal = ExtResource("4_dda1n")
+_texture_disabled = ExtResource("7_4jqwt")
+_texture_focused = ExtResource("7_4jqwt")
+cooldown = 5.0
+cost = 100
+_plant = ExtResource("4_hrvm2")

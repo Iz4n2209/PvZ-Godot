@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://dekk5b8shb7c2"]
+
+[ext_resource type="Script" uid="uid://dwqtx2ybx23ca" path="res://escenas/semilla.gd" id="1_5fs32"]
+[ext_resource type="Texture2D" uid="uid://cr001ep77wd7h" path="res://assets/seed_base.png" id="1_qpgvc"]
+
+[sub_resource type="FontFile" id="FontFile_5fs32"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_u24lp"]
+line_spacing = 0.0
+font = SubResource("FontFile_5fs32")
+font_color = Color(0, 0, 0, 1)
+
+[node name="Semilla" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_5fs32")
+
+[node name="Base" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_qpgvc")
+
+[node name="Imagen" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 20.0
+offset_right = 92.0
+offset_bottom = 104.0
+
+[node name="Cifra" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 19.0
+offset_top = 110.0
+offset_right = 63.0
+offset_bottom = 133.0
+label_settings = SubResource("LabelSettings_u24lp")
+horizontal_alignment = 2
