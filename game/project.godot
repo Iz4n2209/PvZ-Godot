@@ -13,7 +13,6 @@ config_version=5
 config/name="PvZ (CambiosChungos2)"
 run/main_scene="res://scenes/levels/level.tscn"
 config/features=PackedStringArray("4.5", "Forward Plus")
-config/icon="res://test/icon.svg"
 
 [autoload]
 
