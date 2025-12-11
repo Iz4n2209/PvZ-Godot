@@ -7,12 +7,6 @@ var drag : bool = false
 @onready var _animation : AnimationPlayer = $AnimationPlayer
 @onready var tile = null
 
-func _ready() -> void:
-	pass
-
-func _process(delta: float) -> void:
-	if !_animation.is_playing() && !drag:
-		_animation.play("idle")
 
 func take_damage(amount: int) -> void:
 	_health -= amount

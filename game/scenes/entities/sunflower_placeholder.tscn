@@ -1,7 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://c0fm4dvt58afd"]
+[gd_scene load_steps=7 format=3 uid="uid://c0fm4dvt58afd"]
 
 [ext_resource type="PackedScene" uid="uid://c4ks38nvvpb3p" path="res://models/sunflower/source/sunflower.gltf" id="1_hu1fl"]
 [ext_resource type="Script" uid="uid://bw34iio0hvj7j" path="res://scripts/sunflower_placeholder.gd" id="2_rypl3"]
+[ext_resource type="Script" uid="uid://cja8kssqescuc" path="res://scripts/state_machine/state_machine.gd" id="3_42bim"]
+[ext_resource type="Script" uid="uid://bmn3cqkrl7g0" path="res://scripts/states/sunflower/sunflower_state_idle.gd" id="4_ebccn"]
+[ext_resource type="Script" uid="uid://qj2u2r72ebl2" path="res://scripts/states/sunflower/sunflower_state_producing.gd" id="5_cmro7"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rypl3"]
 size = Vector3(0.5, 1.128, 0.5)
@@ -30,4 +33,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00012207031, -0.06414795, 
 shape = SubResource("BoxShape3D_rypl3")
 debug_color = Color(0.37, 0.7584999, 1, 1)
 
+[node name="StateMachine" type="Node" parent="." index="4" node_paths=PackedStringArray("default_state")]
+script = ExtResource("3_42bim")
+default_state = NodePath("SunflowerStateIdle")
+
+[node name="SunflowerStateIdle" type="Node" parent="StateMachine" index="0"]
+script = ExtResource("4_ebccn")
+
+[node name="SunflowerStateProducing" type="Node" parent="StateMachine" index="1"]
+script = ExtResource("5_cmro7")
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer" to="StateMachine/SunflowerStateIdle" method="_on_timer_timeout"]

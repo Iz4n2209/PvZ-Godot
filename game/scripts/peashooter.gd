@@ -12,7 +12,6 @@ func _ready():
 	super._ready()
 
 func _process(delta: float) -> void:
-	super._process(delta)
 
 #	match _current_state:
 #		IDLE:
