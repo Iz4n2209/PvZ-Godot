@@ -1,16 +1,16 @@
 extends Node3D
 class_name BasePlant
 
-var _health : int = 600
+var health : int = 600
 var drag : bool = false
 
-@onready var _animation : AnimationPlayer = $AnimationPlayer
+@onready var animation : AnimationPlayer = $AnimationPlayer
 @onready var tile = null
 
 
 func take_damage(amount: int) -> void:
-	_health -= amount
-	if _health <= 0:
+	health -= amount
+	if health <= 0:
 		die()
 
 func die() -> void:

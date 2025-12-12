@@ -7,7 +7,6 @@ var _lanes : int
 var _spawn_offset = GameManager.centered_offset + Vector3(0,0,-8)
 var _spawn_rate : float = randf_range(10.0, 15.0)
 
-
 func _ready() -> void:
 	GameManager.connect("zombies_start", _timer.start)
 	_lanes = _map.ROWS
@@ -20,7 +19,6 @@ func _on_timer_timeout() -> void:
 	_timer.wait_time = _spawn_rate
 	_timer.start()
 
-
 func _spawn_zombie() -> void:
 	var zombie = _zombie_scene.instantiate()
 	var row = randi() % _lanes
@@ -30,5 +28,4 @@ func _spawn_zombie() -> void:
 	
 	zombie.global_transform.origin = start_tile.global_transform.origin + _spawn_offset
 	
-	get_parent().add_child(zombie)
-	
+	get_parent().add_child(zombie)	

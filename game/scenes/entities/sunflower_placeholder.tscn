@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://c0fm4dvt58afd"]
 
 [ext_resource type="PackedScene" uid="uid://c4ks38nvvpb3p" path="res://models/sunflower/source/sunflower.gltf" id="1_hu1fl"]
-[ext_resource type="Script" uid="uid://bw34iio0hvj7j" path="res://scripts/sunflower_placeholder.gd" id="2_rypl3"]
+[ext_resource type="Script" uid="uid://bw34iio0hvj7j" path="res://scripts/sunflower.gd" id="2_rypl3"]
 [ext_resource type="Script" uid="uid://cja8kssqescuc" path="res://scripts/state_machine/state_machine.gd" id="3_42bim"]
 [ext_resource type="Script" uid="uid://bmn3cqkrl7g0" path="res://scripts/states/sunflower/sunflower_state_idle.gd" id="4_ebccn"]
 [ext_resource type="Script" uid="uid://qj2u2r72ebl2" path="res://scripts/states/sunflower/sunflower_state_producing.gd" id="5_cmro7"]
