@@ -11,7 +11,4 @@ func random() -> int:
 	return randi() % 2 + 1
 	
 func _ready():
-	var index = randi() % MUSIC.size()
-	stream = MUSIC[index]
-	volume_db = -5
-	play()
+	pass

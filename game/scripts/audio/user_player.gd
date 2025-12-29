@@ -9,6 +9,14 @@ func _ready():
 	GameManager.connect("ui_effect", self._on_effect)
 	volume_db = 0
 
+func funcion(name : String):
+	match name:
+		"deny":
+			stream = _deny_sound
+		_:
+			stream = null
+	play()
+
 func _on_effect(effect_name: String):
 	match effect_name:
 		"plant":

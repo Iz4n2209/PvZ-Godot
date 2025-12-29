@@ -17,7 +17,6 @@ var _cost_plant_selected : int = 0
 var _time_to_start_zombies : float = 0.0  
 signal zombies_start
 
-
 # sonido
 signal ui_effect(name : String)
 signal event_effect(name : String)
@@ -35,14 +34,14 @@ func _ready():
 	add_child(timer_zombies) 
 	timer_zombies.start()
 	timer_zombies.connect("timeout", _on_timer_zombies_timeout)
-	
+
 func _on_timer_zombies_timeout():
 	emit_signal("zombies_start")
-	emit_signal("event_effect", "zombies_coming")
+	AudioManager.alarm_play("zombies_coming")
+	## emit_signal("event_effect", "zombies_coming")
 
 func _process(delta: float) -> void:
 	pass
-
 
 func crear_preview(plant : PackedScene):
 		if _preview_plant:
@@ -51,36 +50,32 @@ func crear_preview(plant : PackedScene):
 		_preview_plant.drag = true
 		add_child(_preview_plant)
 
-
 func seleccionar_planta(cost : int, plant : PackedScene, reloading : bool):
 	if sun < cost || reloading:
-		emit_signal("ui_effect", "deny")
+		AudioManager.user_play("deny")
 		emit_signal("not_enough_sun")
 	else:
 		_plant_selected = plant
 		_cost_plant_selected = cost
 		_show_plant_on_cursor = true
 		crear_preview(_plant_selected)
-		emit_signal("ui_effect", "seed")
-		emit_signal("ui_effect", "seed")
+		AudioManager.user_play("seed")
 			
-
 
 func _gestionar_soles(amount : int) -> void:
 	sun = max(0, sun + amount)
 	emit_signal("descontar_soles", sun)
 
-
 func colocar_planta_en_casilla(area: Area3D):
 	if area.ocupado && _plant_selected:
-		emit_signal("ui_effect", "deny")
+		AudioManager.user_play("deny")
 	elif _plant_selected:
 		var planta = _plant_selected.instantiate()
 		planta.global_transform.origin = area.global_transform.origin + centered_offset
 		area.get_parent().add_child(planta)
 		area.ocupado = true
 		planta.tile = area
-		emit_signal("ui_effect", "plant")
+		AudioManager.user_play("plant")
 		emit_signal("planted", _plant_selected)
 		_gestionar_soles(-_cost_plant_selected)
 		
@@ -91,9 +86,8 @@ func colocar_planta_en_casilla(area: Area3D):
 		_plant_selected = null
 		emit_signal("clicked")
 
-
 func recoger_soles(sol : Area3D):
-	emit_signal("ui_effect", "sun_pickup")
+	AudioManager.user_play("sun_pickup")
 	_gestionar_soles(sol.value)
 	emit_signal("clicked")
 	sol.queue_free()

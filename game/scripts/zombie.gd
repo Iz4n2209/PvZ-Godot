@@ -38,7 +38,7 @@ func _process(delta: float) -> void:
 
 func next_door() -> void:
 	_apply_shader_to_meshes(self, _shader_proximity)
-	GameManager.emit_signal("event_effect", "next_door")
+	AudioManager.alarm_play("next_door")
 
 func _attack_plant() -> void:
 	if plant != null:

@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bq3ah7ugu05f7" path="res://models/peashooter/peashooterMine.gltf" id="1_0th2j"]
 [ext_resource type="Script" uid="uid://csifpf63yr8oc" path="res://scripts/peashooter.gd" id="2_y73wn"]
-[ext_resource type="Script" uid="uid://b54wltk3kkouj" path="res://scripts/players/peashooter_player.gd" id="3_pg4lh"]
+[ext_resource type="Script" uid="uid://b54wltk3kkouj" path="res://scripts/audio/peashooter_player.gd" id="3_pg4lh"]
 [ext_resource type="Script" uid="uid://cja8kssqescuc" path="res://scripts/state_machine/state_machine.gd" id="4_jospe"]
 [ext_resource type="Script" uid="uid://cjnccnbl5hdi" path="res://scripts/states/peashooter/peashooter_state_idle.gd" id="5_j1ur8"]
 [ext_resource type="Script" uid="uid://syc6rfaouv4x" path="res://scripts/states/peashooter/peashooter_state_attack.gd" id="6_dmmne"]
