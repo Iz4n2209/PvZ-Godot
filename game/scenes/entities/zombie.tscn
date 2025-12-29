@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://dyruejcgfm3js" path="res://models/zombie/scene.tscn" id="1_frpv3"]
 [ext_resource type="Shader" uid="uid://d2b82uswuxai0" path="res://shaders/zombie_proximity.gdshader" id="2_47c00"]
 [ext_resource type="Script" uid="uid://dh41f3ok6qlvd" path="res://scripts/zombie.gd" id="2_asks5"]
-[ext_resource type="Script" uid="uid://cxjnhl3gtgcki" path="res://scripts/zombie_player.gd" id="3_asks5"]
+[ext_resource type="Script" uid="uid://cxjnhl3gtgcki" path="res://scripts/players/zombie_player.gd" id="3_asks5"]
 [ext_resource type="PackedScene" uid="uid://c8oykb6eluv0u" path="res://scenes/state_machine.tscn" id="5_8iiss"]
 [ext_resource type="Script" uid="uid://dlx15m4q2xb62" path="res://scripts/states/zombie/zombie_state_walk.gd" id="6_q0vya"]
 [ext_resource type="Script" uid="uid://cu0f1d4dgnk3e" path="res://scripts/states/zombie/zombie_state_attack.gd" id="7_8xkb4"]

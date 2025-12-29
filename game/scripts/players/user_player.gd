@@ -5,11 +5,9 @@ var _deny_sound = preload("res://sound/effects/ui/buzzer.mp3")
 var _sun_pickup = preload("res://sound/effects/ui/sun_pickup.ogg")
 var _seed = preload("res://sound/effects/ui/seed_packet_sound.ogg")
 
-
 func _ready():
 	GameManager.connect("ui_effect", self._on_effect)
 	volume_db = 0
-
 
 func _on_effect(effect_name: String):
 	match effect_name:

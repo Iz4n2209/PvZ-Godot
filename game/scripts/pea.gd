@@ -1,5 +1,6 @@
 extends Area3D
 
+signal effect(name : String)
 var _speed : float
 var _direction : int
 var _speed_rot_x : float
@@ -19,7 +20,7 @@ func _process(delta: float) -> void:
 	rotation.x += _speed_rot_x * delta
 	rotation.y += _speed_rot_y * delta
 
-
 func _on_area_entered(area: Area3D) -> void:
 	if !area.is_in_group("proyectil"):
 		queue_free()
+		
