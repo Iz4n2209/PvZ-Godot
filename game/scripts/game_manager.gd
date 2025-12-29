@@ -38,7 +38,6 @@ func _ready():
 func _on_timer_zombies_timeout():
 	emit_signal("zombies_start")
 	AudioManager.alarm_play("zombies_coming")
-	## emit_signal("event_effect", "zombies_coming")
 
 func _process(delta: float) -> void:
 	pass

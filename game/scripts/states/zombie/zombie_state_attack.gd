@@ -8,4 +8,4 @@ func on_process(delta) -> void:
 func _on_detect_plants_area_exited(area: Area3D) -> void:
 	state_machine.change_to("ZombieStateWalk")
 	controlled_node.plant = null
-	controlled_node.emit_signal("effect", "eated")
+	## controlled_node.emit_signal("effect", "eated")

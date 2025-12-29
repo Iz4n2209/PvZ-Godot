@@ -6,6 +6,8 @@ extends CharacterBody3D
 @onready var _timer: Timer = $Timer
 @onready var animation: AnimationPlayer = $Sketchfab_Scene/AnimationPlayer
 @onready var plant : BasePlant = null 
+@onready var zombie_attack_player: AudioStreamPlayer = $ZombieAttackPlayer
+@onready var zombie_hit_player: AudioStreamPlayer = $ZombieHitPlayer
 #endregion
 
 #region movement
@@ -18,7 +20,6 @@ var girl_next_door = false
 var _strongness : int = 100
 var _attack_cooldown : float = 1.0
 var _health : int = 100
-signal effect(name : String)
 #endregion
 #endregion
 
@@ -42,13 +43,17 @@ func next_door() -> void:
 
 func _attack_plant() -> void:
 	if plant != null:
-		plant.take_damage(_strongness)
-		emit_signal("effect", "eating")
+		var killed : bool  = plant.take_damage(_strongness)
+		zombie_attack_player.attack_play("eating")
+		
+		if killed:
+			zombie_attack_player.attack_play("eated")
+			plant = null
 		_timer.start()
 
 func _on_hitbox_area_entered(area: Area3D) -> void:
 	_health -= area.damage
-	emit_signal("effect", "hit")
+	zombie_hit_player.hit()
 #endregion
 
 #region auxiliary functions

@@ -8,10 +8,12 @@ var drag : bool = false
 @onready var tile = null
 
 
-func take_damage(amount: int) -> void:
+func take_damage(amount: int) -> bool:
 	health -= amount
 	if health <= 0:
 		die()
+		return true
+	return false
 
 func die() -> void:
 	queue_free()
