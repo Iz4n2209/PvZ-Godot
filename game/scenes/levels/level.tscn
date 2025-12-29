@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bxsipuj0mhftv"]
+[gd_scene load_steps=13 format=3 uid="uid://bxsipuj0mhftv"]
 
 [ext_resource type="Script" uid="uid://vggtskvbcpr5" path="res://scripts/ejes3D.gd" id="1_2r41h"]
 [ext_resource type="Script" uid="uid://b6u6lnwmshnyw" path="res://scripts/camera.gd" id="2_klq6b"]
@@ -11,6 +11,24 @@
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_wddsb"]
 size = Vector2(20, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d4w6o"]
+albedo_color = Color(0.60605, 0.62, 0.527, 1)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_d4w6o"]
+sky_top_color = Color(0.57, 0.84950006, 1, 1)
+sky_horizon_color = Color(0.6068998, 0.9208386, 0.7913633, 1)
+sky_curve = 0.21961276
+
+[sub_resource type="Sky" id="Sky_mbbpy"]
+sky_material = SubResource("ProceduralSkyMaterial_d4w6o")
+
+[sub_resource type="Environment" id="Environment_ouxo3"]
+background_mode = 2
+background_energy_multiplier = 0.8
+sky = SubResource("Sky_mbbpy")
+ambient_light_source = 3
+ambient_light_color = Color(0.17940001, 0.66989, 0.78, 1)
 
 [node name="Level" type="Node3D"]
 
@@ -31,11 +49,12 @@ collide_with_areas = true
 collide_with_bodies = false
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
-transform = Transform3D(-4.371139e-08, -0.8660253, 0.4999999, 0, 0.4999999, 0.8660253, -1, 3.785517e-08, -2.185569e-08, 5, 6, 0)
+transform = Transform3D(-0.6368878, -0.7404481, 0.21473384, -0.14426282, 0.3880689, 0.9102697, -0.75733906, 0.5487614, -0.35397542, 5, 6, -2.82)
 light_color = Color(0.875875, 0.91, 0.82809997, 1)
 light_cull_mask = 4294966273
-shadow_opacity = 0.6
+shadow_enabled = true
 shadow_blur = 0.305
+directional_shadow_split_1 = 0.005
 
 [node name="Map" parent="." instance=ExtResource("3_b121j")]
 
@@ -46,12 +65,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075, -0.01)
 shape = SubResource("WorldBoundaryShape3D_rmw23")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Escenario"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
 mesh = SubResource("PlaneMesh_wddsb")
+surface_material_override/0 = SubResource("StandardMaterial3D_d4w6o")
 
 [node name="SunSpawner" parent="." instance=ExtResource("8_ouxo3")]
 
 [node name="ZombieSpawner" parent="." instance=ExtResource("8_icy5c")]
 
 [node name="HUD" parent="." instance=ExtResource("4_8c41q")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_ouxo3")
 
 [connection signal="map_ready" from="Map" to="SunSpawner" method="_on_map_map_ready"]

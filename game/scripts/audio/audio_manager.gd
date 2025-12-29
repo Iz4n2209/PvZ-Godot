@@ -2,21 +2,21 @@ extends Node
 
 #region user
 var user_player: AudioStreamPlayer
-var _plant_sound = preload("res://sound/effects/ui/planting.mp3")
-var _deny_sound = preload("res://sound/effects/ui/buzzer.mp3")
-var _sun_pickup = preload("res://sound/effects/ui/sun_pickup.ogg")
-var _seed = preload("res://sound/effects/ui/seed_packet_sound.ogg")
+var PLANT = preload("res://sound/effects/ui/planting.mp3")
+var DENY = preload("res://sound/effects/ui/buzzer.mp3")
+var SUN_PICKUP = preload("res://sound/effects/ui/sun_pickup.ogg")
+var SEED = preload("res://sound/effects/ui/seed_packet_sound.ogg")
 
 func user_play(name: String):
 	match name:
 		"plant":
-			user_player.stream = _plant_sound
+			user_player.stream = PLANT
 		"deny":
-			user_player.stream = _deny_sound
+			user_player.stream = DENY
 		"sun_pickup":
-			user_player.stream = _sun_pickup
+			user_player.stream = SUN_PICKUP
 		"seed":
-			user_player.stream = _seed
+			user_player.stream = SEED
 		_:
 			user_player.stream = null
 	user_player.play()

@@ -19,6 +19,10 @@ config/features=PackedStringArray("4.5", "Forward Plus")
 GameManager="*res://scripts/game_manager.gd"
 AudioManager="*res://scripts/audio/audio_manager.gd"
 
+[filesystem]
+
+import/blender/enabled=false
+
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
