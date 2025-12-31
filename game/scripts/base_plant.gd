@@ -7,7 +7,6 @@ var drag : bool = false
 @onready var animation : AnimationPlayer = $AnimationPlayer
 @onready var tile = null
 
-
 func take_damage(amount: int) -> bool:
 	health -= amount
 	if health <= 0:

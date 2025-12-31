@@ -36,15 +36,12 @@ script = ExtResource("1_gqyqn")
 transform = Transform3D(-4.371139e-08, -0.86602545, -0.49999997, 0, 0.49999997, -0.86602545, 1, -3.7855173e-08, -2.1855692e-08, 0, 0, 0)
 texture_filter = 0
 sprite_frames = SubResource("SpriteFrames_1yunq")
-frame_progress = 0.5098278
+frame_progress = 0.09128014
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
 shape = SubResource("BoxShape3D_gqyqn")
 debug_color = Color(1, 0, 0.016666412, 0.41960785)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
-visible = false
 
 [node name="Timer" type="Timer" parent="."]
 wait_time = 7.0

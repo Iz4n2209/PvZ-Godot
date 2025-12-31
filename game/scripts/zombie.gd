@@ -1,4 +1,5 @@
 extends CharacterBody3D
+class_name Zombie
 
 #region atributes
 #region references
@@ -16,7 +17,6 @@ const DIRECTION : int = 1
 #endregion
 
 #region control
-var girl_next_door = false
 var _strongness : int = 100
 var _attack_cooldown : float = 1.0
 var _health : int = 100
@@ -32,10 +32,6 @@ func _ready() -> void:
 	rotation.y = deg_to_rad(-150)
 	rotation.x = deg_to_rad(20)
 	rotation.z = deg_to_rad(-20)
-
-func _process(delta: float) -> void:
-	if _health <= 0:
-		queue_free()
 
 func next_door() -> void:
 	_apply_shader_to_meshes(self, _shader_proximity)
@@ -54,14 +50,16 @@ func _attack_plant() -> void:
 func _on_hitbox_area_entered(area: Area3D) -> void:
 	_health -= area.damage
 	zombie_hit_player.hit()
+	if _health <= 0:
+		queue_free()
 #endregion
 
 #region auxiliary functions
-func _apply_shader_to_meshes(node: Node, shader : ShaderMaterial) -> void:
+func _apply_shader_to_meshes(node: Node, shader: ShaderMaterial) -> void:
 	for child in node.get_children():
 		if child is MeshInstance3D:
-			var mat := shader.duplicate()
-			child.material_overlay = mat
+			child.material_overlay = shader
 		_apply_shader_to_meshes(child, shader)
+
 #endregion
 #endregion

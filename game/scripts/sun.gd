@@ -11,7 +11,7 @@ var time_to_pick_up : float = 7.0
 func _ready():
 	add_to_group("soles")
 	animation.fixed_size = true
-	connect("input_event", Callable(self, "_on_input_event"))
+	## connect("input_event", Callable(self, "_on_input_event"))
 	
 func _process(delta):
 	animation.play("default")
