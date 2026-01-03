@@ -7,35 +7,53 @@ const COLUMNS : int = 9
 
 var grid = []
 
-var ancho_mapa : float = 0.0
-var largo_mapa : float = 0.0
+var map_width : float = 0.0
+var map_length : float = 0.0
 
 signal map_ready(map_width : float, map_long : float, center : Vector3)
 
 func _ready() -> void:
 	_crear_mapa()
-	emit_signal("map_ready", ancho_mapa, largo_mapa, global_transform.origin)
+	_generate_frontline(get_tile(ROWS/2, 6))
+	emit_signal("map_ready", map_width, map_length, global_transform.origin)
 
-
-func _calcular_tamaño(ancho : float, largo : float):
-	ancho_mapa = ROWS * ancho
-	largo_mapa = COLUMNS * largo
-
-
-func _asignar_colores(casilla, fila, columna):
-	var mesh = casilla.get_node("MeshInstance3D")
-	var material = StandardMaterial3D.new()
+func _crear_mapa():
+	grid.clear()
 	
-	if (fila + columna) % 2 == 0:
-		material.albedo_color = Color("5fb849")
-	else:
-		material.albedo_color = Color("6dd154")
+	var mesh = _casilla_scene.instantiate().get_node("MeshInstance3D")
+	var aabb = mesh.mesh.get_aabb()
+	var tile_width = aabb.size.x
+	var tile_length = aabb.size.z
+	mesh.queue_free()
+	
+	_calculate_map_size(tile_width, tile_length)
+	
+	var width_distance_origins = (ROWS - 1) * tile_width
+	var length_distance_origins = (COLUMNS - 1) * tile_length
+	
+	for i in range(ROWS):
+		grid.append([])
 		
-	mesh.set_surface_override_material(0, material)
-
+		for j in range(COLUMNS):
+			var casilla = _casilla_scene.instantiate()
+			
+			casilla.fila = i
+			casilla.columna = j
+			
+			_asignar_colores(casilla, i, j)
+			
+			casilla.global_transform.origin = Vector3(
+				i * tile_width - width_distance_origins / 2,
+				0,
+				j * tile_length - length_distance_origins / 2
+			)
+			
+			add_child(casilla)
+			
+			grid[i].append(casilla)
 
 func _generate_frontline(tile) -> void:
-	var area_width : float = ancho_mapa
+	var area_width : float = map_width
 	var area_height : float = 5.0
 	var area_length : float = tile.get_node("MeshInstance3D").get_aabb().size.z
 	
@@ -52,50 +70,24 @@ func _generate_frontline(tile) -> void:
 	area.add_child(collision_shape)
 	tile.add_child(area)
 
-
 func _on_area_body_entered(body: PhysicsBody3D) -> void:
 	if body.has_method("next_door"):
 		body.next_door()
 
-
-func _crear_mapa():
-	grid.clear()
+func _asignar_colores(casilla, fila, columna):
+	var mesh = casilla.get_node("MeshInstance3D")
+	var material = StandardMaterial3D.new()
 	
-	var mesh = _casilla_scene.instantiate().get_node("MeshInstance3D")
-	var aabb = mesh.mesh.get_aabb()
-	var ancho = aabb.size.x
-	var largo = aabb.size.z
-	mesh.queue_free()
-	
-	_calcular_tamaño(ancho, largo)
-	
-	var total_ancho = (ROWS - 1) * ancho
-	var total_largo = (COLUMNS - 1) * largo
-	
-	for i in range(ROWS):
-		grid.append([])
+	if (fila + columna) % 2 == 0:
+		material.albedo_color = Color("5fb849")
+	else:
+		material.albedo_color = Color("6dd154")
 		
-		for j in range(COLUMNS):
-			var casilla = _casilla_scene.instantiate()
-			
-			casilla.fila = i
-			casilla.columna = j
-			
-			_asignar_colores(casilla, i, j)
-			
-			casilla.global_transform.origin = Vector3(
-				i * ancho - total_ancho / 2,
-				0,
-				j * largo - total_largo / 2
-			)
-			
-			add_child(casilla)
-			
-			grid[i].append(casilla)
-	
-	
-	_generate_frontline(get_tile(ROWS/2, 6))
+	mesh.set_surface_override_material(0, material)
 
+func _calculate_map_size(ancho : float, largo : float):
+	map_width = ROWS * ancho
+	map_length = COLUMNS * largo
 
 func get_tile(fila: int, columna: int):
 	if fila < 0 or fila >= ROWS: 
@@ -103,8 +95,6 @@ func get_tile(fila: int, columna: int):
 	if columna < 0 or columna >= COLUMNS: 
 		return null
 	return grid[fila][columna]
-
-
 
 func get_lane_x(fila: int) -> float:
 	return grid[fila][0].global_transform.origin.x

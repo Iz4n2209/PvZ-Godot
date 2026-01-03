@@ -9,7 +9,6 @@ var THROWS = [
 func _ready() -> void:
 	get_parent().connect("attack", self._play)
 
-
 func _play() -> void:
 	var random = randi() % THROWS.size()
 	stream = THROWS[random]

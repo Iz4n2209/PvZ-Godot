@@ -17,7 +17,7 @@ offset_top = 5.0
 offset_right = 45.0
 offset_bottom = 45.0
 
-[node name="CartasSemillas" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="."]
 clip_contents = true
 layout_mode = 1
 anchors_preset = 10
@@ -26,7 +26,7 @@ offset_right = 500.0
 offset_bottom = 80.0
 grow_horizontal = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CartasSemillas"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel"]
 clip_contents = true
 layout_mode = 1
 anchors_preset = 15
@@ -35,10 +35,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Soles" parent="CartasSemillas/HBoxContainer" instance=ExtResource("1_lhg4a")]
+[node name="Soles" parent="Panel/HBoxContainer" instance=ExtResource("1_lhg4a")]
 layout_mode = 2
 
-[node name="SemillaGirasol" parent="CartasSemillas/HBoxContainer" instance=ExtResource("1_m5lxu")]
+[node name="SemillaGirasol" parent="Panel/HBoxContainer" instance=ExtResource("1_m5lxu")]
 layout_mode = 2
 _texture_normal = ExtResource("2_0sskl")
 _texture_disabled = ExtResource("4_h022r")
@@ -47,7 +47,7 @@ cooldown = 5.0
 cost = 50
 _plant = ExtResource("5_h022r")
 
-[node name="SemillaLanzaguisantes" parent="CartasSemillas/HBoxContainer" instance=ExtResource("1_m5lxu")]
+[node name="SemillaLanzaguisantes" parent="Panel/HBoxContainer" instance=ExtResource("1_m5lxu")]
 layout_mode = 2
 _texture_normal = ExtResource("4_dda1n")
 _texture_disabled = ExtResource("7_4jqwt")
