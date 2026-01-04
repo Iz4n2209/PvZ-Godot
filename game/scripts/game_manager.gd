@@ -66,13 +66,13 @@ func _gestionar_soles(amount : int) -> void:
 	emit_signal("descontar_soles", sun)
 
 func colocar_planta_en_casilla(area: Area3D):
-	if area.ocupado && _plant_selected:
+	if area.taken && _plant_selected:
 		AudioManager.user_play("deny")
 	elif _plant_selected:
 		var planta = _plant_selected.instantiate()
 		planta.global_transform.origin = area.global_transform.origin + centered_offset
 		area.get_parent().add_child(planta)
-		area.ocupado = true
+		area.taken = true
 		planta.tile = area
 		AudioManager.user_play("plant")
 		emit_signal("planted", _plant_selected)

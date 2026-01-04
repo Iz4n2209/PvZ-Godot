@@ -17,5 +17,5 @@ func take_damage(amount: int) -> bool:
 func die() -> void:
 	queue_free()
 	if tile != null:
-		tile.ocupado = false
+		tile.taken = false
 		tile = null

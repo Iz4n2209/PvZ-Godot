@@ -35,8 +35,8 @@ func _generate_map():
 		for j in range(COLUMNS):
 			var tile = _tile_scene.instantiate()
 			
-			tile.fila = i
-			tile.columna = j
+			tile.row = i
+			tile.col = j
 			
 			_assign_colors(tile, i, j)
 			
