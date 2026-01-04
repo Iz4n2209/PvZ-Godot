@@ -4,8 +4,8 @@ extends Node
 var centered_offset : Vector3 = Vector3(0.25, 0, 0)
 
 # cursor
-var _show_plant_on_cursor = false
-var _preview_plant : Node3D
+var show_plant_on_cursor = false
+var preview_plant : Node3D
 
 # gestión
 const SUN_START : int = 500
@@ -17,14 +17,11 @@ var _cost_plant_selected : int = 0
 var _time_to_start_zombies : float = 0.0  
 signal zombies_start
 
-# sonido
-signal ui_effect(name : String)
-signal event_effect(name : String)
+# señales
 signal descontar_soles(sun_cantity : int)
 signal clicked
 signal not_enough_sun
 signal planted(plant : PackedScene)
-
 
 func _ready():
 	sun = SUN_START
@@ -39,15 +36,12 @@ func _on_timer_zombies_timeout():
 	emit_signal("zombies_start")
 	AudioManager.alarm_play("zombies_coming")
 
-func _process(delta: float) -> void:
-	pass
-
 func crear_preview(plant : PackedScene):
-		if _preview_plant:
-			_preview_plant.queue_free()
-		_preview_plant = plant.instantiate()
-		_preview_plant.drag = true
-		add_child(_preview_plant)
+		if preview_plant:
+			preview_plant.queue_free()
+		preview_plant = plant.instantiate()
+		preview_plant.drag = true
+		add_child(preview_plant)
 
 func seleccionar_planta(cost : int, plant : PackedScene, reloading : bool):
 	if sun < cost || reloading:
@@ -56,14 +50,10 @@ func seleccionar_planta(cost : int, plant : PackedScene, reloading : bool):
 	else:
 		_plant_selected = plant
 		_cost_plant_selected = cost
-		_show_plant_on_cursor = true
+		show_plant_on_cursor = true
 		crear_preview(_plant_selected)
 		AudioManager.user_play("seed")
 			
-
-func _gestionar_soles(amount : int) -> void:
-	sun = max(0, sun + amount)
-	emit_signal("descontar_soles", sun)
 
 func colocar_planta_en_casilla(area: Area3D):
 	if area.taken && _plant_selected:
@@ -78,12 +68,16 @@ func colocar_planta_en_casilla(area: Area3D):
 		emit_signal("planted", _plant_selected)
 		_gestionar_soles(-_cost_plant_selected)
 		
-		if _preview_plant:
-			_preview_plant.queue_free()
-			_preview_plant = null
+		if preview_plant:
+			preview_plant.queue_free()
+			preview_plant = null
 		
 		_plant_selected = null
 		emit_signal("clicked")
+
+func _gestionar_soles(amount : int) -> void:
+	sun = max(0, sun + amount)
+	emit_signal("descontar_soles", sun)
 
 func recoger_soles(sol : Area3D):
 	AudioManager.user_play("sun_pickup")
