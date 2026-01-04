@@ -7,11 +7,12 @@ var _falling : bool = true
 var _speed : float = 1.0
 var value : int = 50
 var time_to_pick_up : float = 7.0
+var time : float = 0.0
+var speed : float = 5.0
 
 func _ready():
 	add_to_group("soles")
 	animation.fixed_size = true
-	## connect("input_event", Callable(self, "_on_input_event"))
 	
 func _process(delta):
 	animation.play("default")
@@ -26,7 +27,8 @@ func _process(delta):
 		position.y -= _speed * delta
 	
 	if !timer.is_stopped() && timer.time_left < 3.0:
-		animation.transparency = 0.5
+		animation.transparency = (sin(time * speed) + 1.0) * 0.5
+		time += delta
 
 func _on_area_entered(area: Area3D) -> void:
 	if area.is_in_group("casilla"):

@@ -1,17 +1,17 @@
 [gd_scene load_steps=8 format=3 uid="uid://coq1m08oeumyu"]
 
-[ext_resource type="PackedScene" uid="uid://bq3ah7ugu05f7" path="res://models/peashooter/peashooterMine.gltf" id="1_0th2j"]
-[ext_resource type="Script" uid="uid://csifpf63yr8oc" path="res://scripts/peashooter.gd" id="2_y73wn"]
-[ext_resource type="Script" uid="uid://b54wltk3kkouj" path="res://scripts/audio/peashooter_player.gd" id="3_pg4lh"]
-[ext_resource type="Script" uid="uid://cja8kssqescuc" path="res://scripts/state_machine/state_machine.gd" id="4_jospe"]
-[ext_resource type="Script" uid="uid://cjnccnbl5hdi" path="res://scripts/states/peashooter/peashooter_state_idle.gd" id="5_j1ur8"]
-[ext_resource type="Script" uid="uid://syc6rfaouv4x" path="res://scripts/states/peashooter/peashooter_state_attack.gd" id="6_dmmne"]
+[ext_resource type="PackedScene" uid="uid://bq3ah7ugu05f7" path="res://models/peashooter/peashooterMine.gltf" id="1_u5eiu"]
+[ext_resource type="Script" uid="uid://csifpf63yr8oc" path="res://scripts/plants/peashooter.gd" id="2_1o7pc"]
+[ext_resource type="Script" uid="uid://b54wltk3kkouj" path="res://scripts/audio/peashooter_player.gd" id="3_ttljy"]
+[ext_resource type="Script" uid="uid://cja8kssqescuc" path="res://scripts/state_machine/state_machine.gd" id="4_iagpa"]
+[ext_resource type="Script" uid="uid://cjnccnbl5hdi" path="res://scripts/states/peashooter/peashooter_state_idle.gd" id="5_mbbd7"]
+[ext_resource type="Script" uid="uid://syc6rfaouv4x" path="res://scripts/states/peashooter/peashooter_state_attack.gd" id="6_q58jr"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bdp5y"]
 size = Vector3(0.5, 1.128, 0.5)
 
-[node name="Peashooter" node_paths=PackedStringArray("animacion") instance=ExtResource("1_0th2j")]
-script = ExtResource("2_y73wn")
+[node name="Peashooter" node_paths=PackedStringArray("animacion") instance=ExtResource("1_u5eiu")]
+script = ExtResource("2_1o7pc")
 animacion = NodePath("AnimationPlayer")
 
 [node name="hoja1" parent="." index="2"]
@@ -44,16 +44,16 @@ debug_shape_thickness = 5
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6252953, -0.4701324)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." index="13"]
-script = ExtResource("3_pg4lh")
+script = ExtResource("3_ttljy")
 
 [node name="StateMachine" type="Node" parent="." index="14" node_paths=PackedStringArray("default_state")]
-script = ExtResource("4_jospe")
+script = ExtResource("4_iagpa")
 default_state = NodePath("PeashooterStateIdle")
 
 [node name="PeashooterStateIdle" type="Node" parent="StateMachine" index="0"]
-script = ExtResource("5_j1ur8")
+script = ExtResource("5_mbbd7")
 
 [node name="PeashooterStateAttack" type="Node" parent="StateMachine" index="1"]
-script = ExtResource("6_dmmne")
+script = ExtResource("6_q58jr")
 
 [connection signal="attack" from="." to="StateMachine/PeashooterStateIdle" method="_on_peashooter_attack"]

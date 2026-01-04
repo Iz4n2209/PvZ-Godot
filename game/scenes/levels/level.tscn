@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://vggtskvbcpr5" path="res://scripts/ejes3D.gd" id="1_2r41h"]
 [ext_resource type="Script" uid="uid://b6u6lnwmshnyw" path="res://scripts/camera.gd" id="2_klq6b"]
 [ext_resource type="PackedScene" uid="uid://cpd5y0hbvbipo" path="res://scenes/map/map.tscn" id="3_b121j"]
-[ext_resource type="PackedScene" uid="uid://bev016xpc15bo" path="res://scenes/ui/hud.tscn" id="4_8c41q"]
+[ext_resource type="PackedScene" uid="uid://bev016xpc15bo" path="res://scenes/HUD/hud.tscn" id="4_8c41q"]
 [ext_resource type="PackedScene" uid="uid://ifd62x1sepfl" path="res://scenes/entities/zombie_spawner.tscn" id="8_icy5c"]
 [ext_resource type="PackedScene" uid="uid://cfapxmsbre10a" path="res://scenes/entities/sun_generator.tscn" id="8_ouxo3"]
 

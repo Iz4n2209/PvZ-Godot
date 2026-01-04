@@ -77,6 +77,9 @@ script = ExtResource("6_q0vya")
 [node name="ZombieStateAttack" type="Node" parent="StateMachine"]
 script = ExtResource("7_8xkb4")
 
+[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="."]
+
 [connection signal="area_entered" from="DetectPlants" to="StateMachine/ZombieStateWalk" method="_on_detect_plants_area_entered"]
 [connection signal="area_exited" from="DetectPlants" to="StateMachine/ZombieStateAttack" method="_on_detect_plants_area_exited"]
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_exited"]

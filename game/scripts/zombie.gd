@@ -60,6 +60,8 @@ func _apply_shader_to_meshes(node: Node, shader: ShaderMaterial) -> void:
 		if child is MeshInstance3D:
 			child.material_overlay = shader
 		_apply_shader_to_meshes(child, shader)
-
 #endregion
+
+func _on_visible_on_screen_notifier_3d_screen_exited() -> void:
+	queue_free()
 #endregion

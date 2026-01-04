@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://do3rexmkn183f"]
 
-[ext_resource type="Script" uid="uid://s73om5l8x66c" path="res://scripts/tile.gd" id="1_d35c0"]
+[ext_resource type="Script" uid="uid://s73om5l8x66c" path="res://scripts/map/tile.gd" id="1_d35c0"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_lldjl"]
 lightmap_size_hint = Vector2i(7, 12)

@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://cfapxmsbre10a"]
 
-[ext_resource type="Script" uid="uid://eaujmrwtnk8k" path="res://scripts/sun_generator.gd" id="1_c48rw"]
+[ext_resource type="Script" uid="uid://eaujmrwtnk8k" path="res://scripts/generators/sun_generator.gd" id="1_c48rw"]
 
 [node name="SunSpawner" type="Node3D"]
 script = ExtResource("1_c48rw")

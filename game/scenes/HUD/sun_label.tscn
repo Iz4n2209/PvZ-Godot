@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://dhybqjqocvduu"]
 
 [ext_resource type="Texture2D" uid="uid://cnwaxk01cew87" path="res://assets/objects/Sun.png" id="1_njk2a"]
-[ext_resource type="Script" uid="uid://cmx6tclndjo0d" path="res://scripts/soles.gd" id="1_woscy"]
+[ext_resource type="Script" uid="uid://cmx6tclndjo0d" path="res://scripts/HUD/sun_panel.gd" id="1_woscy"]
 [ext_resource type="FontFile" uid="uid://dnkxb538l4nmk" path="res://fonts/Pixellari.ttf" id="2_mu7n3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mu7n3"]

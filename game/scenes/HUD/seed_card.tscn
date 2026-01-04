@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://3cqihtac0mn7"]
 
-[ext_resource type="Script" uid="uid://dl2oaa3nile1o" path="res://scripts/seed_card.gd" id="1_vujuj"]
+[ext_resource type="Script" uid="uid://dl2oaa3nile1o" path="res://scripts/HUD/seed_card.gd" id="1_vujuj"]
 [ext_resource type="FontFile" uid="uid://dnkxb538l4nmk" path="res://fonts/Pixellari.ttf" id="2_avhd2"]
 [ext_resource type="Texture2D" uid="uid://dunpxnka78ux0" path="res://assets/seeds/Peashooter-card.png" id="2_jv4cd"]
 

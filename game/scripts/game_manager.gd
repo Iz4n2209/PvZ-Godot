@@ -8,19 +8,18 @@ var show_plant_on_cursor = false
 var preview_plant : Node3D
 
 # gestión
-const SUN_START : int = 500
+const SUN_START : int = 50
 var sun : int
 var _plant_selected : PackedScene
 var _cost_plant_selected : int = 0
 
 # zombies
-var _time_to_start_zombies : float = 0.0  
+var _time_to_start_zombies : float = 12.0  
 signal zombies_start
 
 # señales
 signal descontar_soles(sun_cantity : int)
 signal clicked
-signal not_enough_sun
 signal planted(plant : PackedScene)
 
 func _ready():
@@ -46,7 +45,6 @@ func crear_preview(plant : PackedScene):
 func seleccionar_planta(cost : int, plant : PackedScene, reloading : bool):
 	if sun < cost || reloading:
 		AudioManager.user_play("deny")
-		emit_signal("not_enough_sun")
 	else:
 		_plant_selected = plant
 		_cost_plant_selected = cost

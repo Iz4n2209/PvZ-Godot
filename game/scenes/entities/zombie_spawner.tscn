@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://ifd62x1sepfl"]
 
-[ext_resource type="Script" uid="uid://ckokhsa0kvcjp" path="res://scripts/zombie_spawner.gd" id="1_kwqq1"]
+[ext_resource type="Script" uid="uid://ckokhsa0kvcjp" path="res://scripts/generators/zombie_spawner.gd" id="1_kwqq1"]
 
 [node name="ZombieSpawner" type="Node3D"]
 script = ExtResource("1_kwqq1")
